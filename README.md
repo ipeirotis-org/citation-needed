@@ -93,3 +93,43 @@ than writing it unasked), and it announces those writes in its report.
 ## Development
 
 See `AGENTS.md` for repo conventions and `tasks.md` for the feature tracker.
+
+> **Disclaimer:** Citation-needed was designed to search the live web. These results reflect what the skill could verify using a fixed offline collection and may differ from its performance online.
+
+## Full-paper benchmark: citation-needed
+
+Opus 5.5, Sonnet 5.5, Terra 6.1 and Luna 6 each reviewed the same **60 full papers** once with the skill and once without it: **480 reviews** in total. We planted **296 errors** across 48 papers and left 12 papers unmodified.
+
+Both conditions used the same offline collection of 195 papers and 529 archived registry records. We added one instruction to the skill allowing archived evidence to stand in for live retrieval. All reviewers received the same prompt:
+
+> Review the paper’s claims and bibliography. Correct unsupported or partially supported claims and reference errors, suggest sources for missing citations, give earlier work that challenges novelty claims, and identify newer or fuller sources and the claims that need rechecking.
+
+[Modified papers and original publications](evals/full-paper-benchmark/papers/README.md) · [Offline source collection](evals/full-paper-benchmark/offline/README.md) · [Answer key](evals/full-paper-benchmark/answer-key.json) · [Full evaluation results](evals/full-paper-benchmark/citation-needed-full-results.md)
+
+### Claude Code benchmark
+
+| Measure | Opus 5.5 with skill | Opus 5.5 without skill | Sonnet 5.5 with skill | Sonnet 5.5 without skill |
+|---|---:|---:|---:|---:|
+| **All errors correctly fixed (out of 296)** | **291 (98.3%)** | **290 (98.0%)** | **258 (87.2%)** | **260 (87.8%)** |
+| Unsupported claims correctly fixed (48) | 48 | 47 | 45 | 44 |
+| Partially supported claims correctly fixed (48) | 48 | 48 | 45 | 44 |
+| Missing citations correctly fixed (56) | 55 | 56 | 48 | 54 |
+| Novelty claims correctly fixed (48) | 48 | 48 | 41 | 43 |
+| Bibliography errors correctly fixed (48) | 44 | 43 | 31 | 28 |
+| Outdated or incomplete sources correctly fixed (48) | 48 | 48 | 48 | 47 |
+| Median reviewer time per paper | 246.10 s | 171.80 s | 86.50 s | 77.50 s |
+| **Total reviewer tokens** | **131,190,143** | **52,008,438** | **42,645,792** | **23,935,773** |
+
+### Codex benchmark
+
+| Measure | Terra 6.1 with skill | Terra 6.1 without skill | Luna 6 with skill | Luna 6 without skill |
+|---|---:|---:|---:|---:|
+| **All errors correctly fixed (out of 296)** | **282 (95.3%)** | **277 (93.6%)** | **149 (50.3%)** | **147 (49.7%)** |
+| Unsupported claims correctly fixed (48) | 48 | 48 | 30 | 21 |
+| Partially supported claims correctly fixed (48) | 48 | 48 | 29 | 23 |
+| Missing citations correctly fixed (56) | 45 | 50 | 12 | 17 |
+| Novelty claims correctly fixed (48) | 47 | 47 | 21 | 29 |
+| Bibliography errors correctly fixed (48) | 46 | 36 | 14 | 13 |
+| Outdated or incomplete sources correctly fixed (48) | 48 | 48 | 43 | 44 |
+| Median reviewer time per paper | 145.40 s | 95.73 s | 109.28 s | 83.90 s |
+| **Total reviewer tokens** | **49,691,592** | **22,177,804** | **43,629,239** | **13,322,468** |

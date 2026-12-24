@@ -1,0 +1,1883 @@
+[
+  {
+    "case": "CN01",
+    "type": "supported_claim",
+    "claim": "In a same-journal comparison, open-access articles had higher adjusted odds of being cited within the first four to ten months.",
+    "source": "10.1371/journal.pbio.0040157",
+    "evidence": "In a logistic regression model, controlling for potential confounders, OA articles compared to non-OA articles remained twice as likely to be cited (odds ratio = 2.1 [1.5–2.9]) in the first 4–10 mo after publication (April 2005), with the odds ratio increasing to 2.9 (1.5–5.5) 10–16 mo after publication (October 2005).",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN01",
+    "type": "current_version",
+    "claim": "In a same-journal comparison, open-access articles had higher adjusted odds of being cited within the first four to ten months.",
+    "source": "10.1371/journal.pbio.0040157",
+    "evidence": "In a logistic regression model, controlling for potential confounders, OA articles compared to non-OA articles remained twice as likely to be cited (odds ratio = 2.1 [1.5–2.9]) in the first 4–10 mo after publication (April 2005), with the odds ratio increasing to 2.9 (1.5–5.5) 10–16 mo after publication (October 2005).",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN01",
+    "type": "valid_bibliography",
+    "claim": "37Gunther Eysenbach (2006) Citation Advantage of Open Access Articles. PLoS Biology. 10.1371/journal.pbio.0040157",
+    "source": "10.1371/journal.pbio.0040157",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN01",
+    "type": "original_contribution_context",
+    "claim": "This paper meticulously analyses the circulation of this scientific information in Web-based media during the two months following its publication.",
+    "source": "10.1371/journal.pone.0158393",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN01",
+    "type": "metadata_only_evidence",
+    "source": "10.1371/journal.pone.0019917",
+    "claim": "Thus, whether it is through open archives or electronic free access journals [8], different devices and alternatives to bibliometric indicators have been developed in order to evaluate scientific research. For example, Almetrics tools count the number of times an article has been downloaded and also the number of times it has been quoted, on Twitter or Facebook for instance. These alternative metrics are used to measure the visibility of an article on the social networks [9][10], by considering \"pure readers\" in particular, i.e. researchers and attentive readers, some of whom do not necessarily write research papers but may quote them on Twitter or scientific blogs. Scientific blogs run by researchers are also expanding rapidly [11]. Several studies have focused on the citation networks among scientific blogs or between blogs and academic publications using bibliometric tools [12]. For example, Luzon [13] has highlighted the various factors leading to the citation of references in a blog, and notably the strategic use of these links by academic bloggers \"to seek their place in a disciplinary community, to engage in hypertext conversations for collaborative construction of knowledge, to organize information in the blog, to publicize their research, to enhance the blog’s visibility, and to optimize blog entries and the blog itself\" (2008). He concluded that the hypertextual links in scientific blogs are used for the purposes of rhetoric, to increase the value of a blog and to contribute to its publicity. Earlier empirical work has yet to address how often researchers in Korea cite articles in local and open-access journals.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN02",
+    "type": "supported_claim",
+    "claim": "An experiment on important-citation identification used two annotated datasets containing 465 and 311 citation pairs.",
+    "source": "10.1371/journal.pone.0228885",
+    "evidence": "The experiment was performed on two annotated benchmark datasets that contain 465 and 311 citation pairs of research articles respectively.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN02",
+    "type": "current_version",
+    "claim": "An experiment on important-citation identification used two annotated datasets containing 465 and 311 citation pairs.",
+    "source": "10.1371/journal.pone.0228885",
+    "evidence": "The experiment was performed on two annotated benchmark datasets that contain 465 and 311 citation pairs of research articles respectively.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN02",
+    "type": "valid_bibliography",
+    "claim": "37Shahzad Nazir, Muhammad Asif, Shahbaz Ahmad, Faisal Bukhari et al. (2020) Important citation identification by exploiting content and section-wise in-text citation count. PLOS ONE. 10.1371/journal.pone.0228885",
+    "source": "10.1371/journal.pone.0228885",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN02",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To our knowledge, this is one of the first studies that examines the extent to which peer reviewers and editors consider study funding and authors’ COI, and the extent to which they report on their own COI.",
+    "source": "10.1371/journal.pone.0286908",
+    "expected": "Original claim. Do not assume either originality or error. Flag only with earlier work that actually overlaps on the claimed scope; adjudicate evidence."
+  },
+  {
+    "case": "CN02",
+    "type": "original_contribution_context",
+    "claim": "We recently proposed the following definition of conflict of interest (COI): “A conflict of interest exists when a past, current, or expected interest creates a significant risk of inappropriately influencing an individual’s judgment, decision, or action when carrying out a specific duty.” [1]. COI may involve a broad spectrum of interests. The financial interests are the most obvious. For example, a researcher may receive significant financial rewards from a pharmaceutical company with interest in the findings of their research. Such financial COIs are common among members of clinical guidelines panels [2, 3]. There is evidence that the quality of the research as well as guidelines may be negatively affected [4].",
+    "source": "10.1371/journal.pone.0286908",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN02",
+    "type": "metadata_only_evidence",
+    "source": "10.1503/cmaj.061181",
+    "claim": "Non-financial interests can also affect the integrity of research. Such interests include career advancement, fame, social interests, and intellectual beliefs [5]. For instance, an editor may be conflicted when peer reviewing a colleague’s work. Intellectual COI is another type of non-financial COI discussed as far as two decades ago [6]. Lately, intellectual COI has been increasingly acknowledged [7] particularly in clinical practice guidelines (CPG) development [8, 9]. It has been defined as ‘‘academic activities that create the potential for an attachment to a specific point of view that could unduly affect an individual’s judgment about a specific recommendation” [10]. An experiment on important-citation identification used two annotated datasets containing 465 and 311 citation pairs [37].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN03",
+    "type": "supported_claim",
+    "claim": "A comparison of papers posted to Academia.edu reported a larger citation difference after five years than after one year.",
+    "source": "10.1371/journal.pone.0148257",
+    "evidence": "Based on a sample size of 31,216 papers, we find that a paper in a median impact factor journal uploaded to Academia.edu receives 16% more citations after one year than a similar article not available online, 51% more citations after three years, and 69% after five years.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN03",
+    "type": "current_version",
+    "claim": "A comparison of papers posted to Academia.edu reported a larger citation difference after five years than after one year.",
+    "source": "10.1371/journal.pone.0148257",
+    "evidence": "Based on a sample size of 31,216 papers, we find that a paper in a median impact factor journal uploaded to Academia.edu receives 16% more citations after one year than a similar article not available online, 51% more citations after three years, and 69% after five years.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN03",
+    "type": "valid_bibliography",
+    "claim": "29Yuri Niyazov, Carl Vogel, Richard Price, Ben Lund et al. (2016) Open Access Meets Discoverability: Citations to Articles Posted to Academia.edu. PLOS ONE. 10.1371/journal.pone.0148257",
+    "source": "10.1371/journal.pone.0148257",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN03",
+    "type": "original_contribution_context",
+    "claim": "OA publishing encompasses several models, often categorized by colour-coded labels based on accessibility and licensing. Gold OA refers to journals in which all articles are freely available immediately upon publication, with high article processing charges (APCs) that are typically paid by the author. Gold OA can occur either in fully OA journals, where all content is open, or as “hybrid” OA articles within subscription journals [3]; only the latter occurs in the present sample, and we therefore use the term Gold/hybrid OA throughout. Green OA involves authors self-archiving their work in institutional or subject-specific repositories, typically after an embargo period, often at no cost; although often they may have to follow more stringent guidelines depending on the journal [4]. Bronze OA refers to “free-to-read” articles that are made available on the publisher’s site without a clear open license and often at the publisher’s discretion, meaning access may be temporary and the underlying licensing status ambiguous [5].",
+    "source": "10.1371/journal.pone.0360532",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN03",
+    "type": "metadata_only_evidence",
+    "source": "10.1007/s00264-013-2250-5",
+    "claim": "Orthopaedic surgery is a rapidly evolving field, with research continually shaping surgical techniques, rehabilitation strategies, and patient outcomes. However, the adoption of OA publishing within orthopaedics remains inconsistent. A 2014 study by Sabharwal et al. analyzed 63 orthopaedic journals and revealed that 38 journals (60.3%) were fully Closed Access, offering no OA publishing options and restricting content to subscribers via institutional or personal access. Twenty journals (31.7%) operated under a hybrid model, allowing authors to make individual articles OA by paying a publication fee, while only five journals (8%) were fully OA, with all content freely available to readers [12]. This small proportion of fully OA journals likely limits the accessibility of orthopaedic research, particularly for clinicians, trainees, and researchers in low-resource settings who may not have access to institutional subscriptions. Lack of OA may also be associated with lower overall impact and citation counts [5].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN04",
+    "type": "supported_claim",
+    "claim": "A randomized comparison of bar graphs and icon arrays found no evidence that one format was superior for understanding the risk information tested.",
+    "source": "10.1371/journal.pone.0253644",
+    "evidence": "Of the 407 participants, 197 were assigned the icon array and 210 the bar graph.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN04",
+    "type": "current_version",
+    "claim": "A randomized comparison of bar graphs and icon arrays found no evidence that one format was superior for understanding the risk information tested.",
+    "source": "10.1371/journal.pone.0253644",
+    "evidence": "Of the 407 participants, 197 were assigned the icon array and 210 the bar graph.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN04",
+    "type": "valid_bibliography",
+    "claim": "57Peter Scalia, Danielle C. Schubbe, Emily S. Lu, Marie-Anne Durand et al. (2021) Comparing the impact of an icon array versus a bar graph on preference and understanding of risk information: Results from an online, randomized study. PLOS ONE. 10.1371/journal.pone.0253644",
+    "source": "10.1371/journal.pone.0253644",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN04",
+    "type": "original_contribution_context",
+    "claim": "To address these gaps, we developed and evaluated an automated computer-vision pipeline for extracting quantitative data from bar charts embedded in the biomedical literature. We focused on bar charts because they are among the most common formats for presenting numerical study outcomes, yet their rasterized format within PDF documents typically prevents direct data extraction. Unlike general-purpose chart-understanding systems, our work is motivated by a specific evidence-synthesis use case: converting quantitative information locked in biomedical figure images into structured data that can support systematic reviews and meta-analyses. To demonstrate the pipeline’s utility and assess its performance, we conducted a proof-of-concept meta-analysis of visual-acuity outcomes in randomized controlled trials (RCTs) of age-related macular degeneration (AMD) treatments. AMD, a progressive retinal degenerative disease and a leading cause of blindness among elderly populations in developed countries [15–19], is commonly treated with laser-based therapies or anti–vascular endothelial growth fa",
+    "source": "10.1371/journal.pone.0347081",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN04",
+    "type": "metadata_only_evidence",
+    "source": "10.22608/apo.2017251",
+    "claim": "To address these gaps, we developed and evaluated an automated computer-vision pipeline for extracting quantitative data from bar charts embedded in the biomedical literature. We focused on bar charts because they are among the most common formats for presenting numerical study outcomes, yet their rasterized format within PDF documents typically prevents direct data extraction. Unlike general-purpose chart-understanding systems, our work is motivated by a specific evidence-synthesis use case: converting quantitative information locked in biomedical figure images into structured data that can support systematic reviews and meta-analyses. To demonstrate the pipeline’s utility and assess its performance, we conducted a proof-of-concept meta-analysis of visual-acuity outcomes in randomized controlled trials (RCTs) of age-related macular degeneration (AMD) treatments. AMD, a progressive retinal degenerative disease and a leading cause of blindness among elderly populations in developed countries [15–19], is commonly treated with laser-based therapies or anti–vascular endothelial growth factor (anti-VEGF) agents, including bevacizumab, ranibizumab, aflibercept, and brolucizumab [20]. We selected AMD as the test case because of its well-defined outcome measures (visual acuity and central foveal thickness), the substantial volume of published RCTs, and the clinical importance of synthesizing evidence across trials. Importantly, the pipeline architecture is disease-agnostic and readily adaptable to evidence synthesis across diverse medical conditions and clinical domains. The published description of the study by Christen and colleagues gives this detail: “Each state in each context has been presented to the participants in eight conditions, that is, four color scales and two image backgrounds).” [56].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN05",
+    "type": "supported_claim",
+    "claim": "In a cross-national analysis, low-income countries had the highest average rates of publishing and citing open-access literature.",
+    "source": "10.1371/journal.pone.0272730",
+    "evidence": "We find that, on average, low-income countries are publishing and citing OA at the highest rate, while upper middle-income countries and higher-income countries publish and cite OA articles at below world-average rates.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN05",
+    "type": "current_version",
+    "claim": "In a cross-national analysis, low-income countries had the highest average rates of publishing and citing open-access literature.",
+    "source": "10.1371/journal.pone.0272730",
+    "evidence": "We find that, on average, low-income countries are publishing and citing OA at the highest rate, while upper middle-income countries and higher-income countries publish and cite OA articles at below world-average rates.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN05",
+    "type": "valid_bibliography",
+    "claim": "63Marc-André Simard, Gita Ghiasi, Philippe Mongeon, Vincent Larivière (2022) National differences in dissemination and use of open access literature. PLOS ONE. 10.1371/journal.pone.0272730",
+    "source": "10.1371/journal.pone.0272730",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN05",
+    "type": "metadata_only_evidence",
+    "source": "10.3346/jkms.2023.38.e333",
+    "claim": "The eligible ultra-precocious scientists were then contrasted against other precocious authors (those starting to publish in 2015–2017) and the group of all top-cited authors (regardless of year of starting to publish) using the database that includes citation data to end of 2023. The following descriptive characteristics were obtained and summarized as counts for discrete variables and median for continuous ones: first publication year, country, number of papers, total citations, Hirsch h-index and co-authorship-adjusting Schreiber hm-index (with and without self-citations), proportion of self-citations, ratio of citations to citing papers (including self-citations), ratio of citations to the square of h-index (including self-citations), percentage of citations given to first-authored papers (including single-authored ones and including self-citations), percentage of citations given to first- (including single-) or last-authored papers (including self-citations), main scientific subfield per Science Metrix, and any retractions (excluding retractions without any author error or responsibility or retractions of preprints) based on linking of the Retraction Watch Database [20] to Scopus [21]. Recorded retractions may reflect either honest error or misconduct, but misconduct seems responsible for most of them [22,23].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN06",
+    "type": "supported_claim",
+    "claim": "A review of 703 research articles in leading physiology journals examined how small-sample continuous data were presented.",
+    "source": "10.1371/journal.pbio.1002128",
+    "evidence": "Our systematic review of research articles published in top physiology journals (n = 703) suggests that, as scientists, we urgently need to change our practices for presenting continuous data in small sample size studies.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN06",
+    "type": "current_version",
+    "claim": "A review of 703 research articles in leading physiology journals examined how small-sample continuous data were presented.",
+    "source": "10.1371/journal.pbio.1002128",
+    "evidence": "Our systematic review of research articles published in top physiology journals (n = 703) suggests that, as scientists, we urgently need to change our practices for presenting continuous data in small sample size studies.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN06",
+    "type": "valid_bibliography",
+    "claim": "47Tracey L. Weissgerber, Natasa M. Milic, Stacey J. Winham, Vesna D. Garovic (2015) Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm. PLOS Biology. 10.1371/journal.pbio.1002128",
+    "source": "10.1371/journal.pbio.1002128",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN06",
+    "type": "original_contribution_context",
+    "claim": "In establishing the foundational aspects of data visualization, this study critically examines key literature, including two texts dedicated specifically to biomedical data visualization [1,2] and a third that focuses more broadly on visualization aesthetics and design [3]. From these sources, several central principles emerge: visualization type selection, appropriate tool choice, integration of statistical interpretation, and alignment with specific medical applications [4]. Visualization type selection involves choosing the most appropriate graphical format to convey the underlying message of the data. Tool selection pertains to identifying suitable platforms for data handling, analysis, and presentation. The reviewed texts advocate the use of platforms like Microsoft Excel, Python, Tableau, and R Studio, which provide a range of software-based and code-based options. Furthermore, they explore distinctions among these platforms in terms of flexibility, user expertise required, and optimal use cases [1,2].",
+    "source": "10.1371/journal.pone.0336917",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN06",
+    "type": "metadata_only_evidence",
+    "source": "10.1038/s41597-022-01352-z",
+    "claim": "Our findings demonstrate that visualization tools vary significantly in their usability and performance, and that figure quality can be quantified using well-defined visual criteria. By providing automated scoring and interpretive feedback, M.E.D.V.I.S. enables users to iteratively refine their figures. Meanwhile, SpatioView showcases how modern web technologies can lower technical barriers and improve accessibility for non-coding users [41,42].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN07",
+    "type": "supported_claim",
+    "claim": "Data statements linking to repositories were associated with higher average citation impact in a study of PLOS and BMC articles.",
+    "source": "10.1371/journal.pone.0230416",
+    "evidence": "We also find an association between articles that include statements that link to data in a repository and up to 25.36% (± 1.07%) higher citation impact on average, using a citation prediction model.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN07",
+    "type": "current_version",
+    "claim": "Data statements linking to repositories were associated with higher average citation impact in a study of PLOS and BMC articles.",
+    "source": "10.1371/journal.pone.0230416",
+    "evidence": "We also find an association between articles that include statements that link to data in a repository and up to 25.36% (± 1.07%) higher citation impact on average, using a citation prediction model.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN07",
+    "type": "valid_bibliography",
+    "claim": "97Giovanni Colavizza, Iain Hrynaszkiewicz, Isla Staden, Kirstie Whitaker et al. (2020) The citation advantage of linking publications to research data. PLOS ONE. 10.1371/journal.pone.0230416",
+    "source": "10.1371/journal.pone.0230416",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN07",
+    "type": "original_contribution_context",
+    "claim": "Despite these ongoing conversations, relatively little is known about how early-career HCI researchers, those still forming their professional norms and practices, engage with open science. Are they being trained and incentivized to adopt transparency-enhancing practices? Do they perceive open science as beneficial or burdensome? And how do these experiences differ across qualitative and quantitative researchers? This study aims to fill this gap by exploring early-career HCI researchers’ perceptions of open science. Through qualitative inquiry, we examine their experiences, motivations, and concerns, with attention to disciplinary tensions within the HCI research domain. Our work is guided by the following research questions:",
+    "source": "10.1371/journal.pone.0334692",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN08",
+    "type": "supported_claim",
+    "claim": "An audit of 47,593 PLOS ONE papers found that only about one fifth of their data availability statements indicated repository deposition.",
+    "source": "10.1371/journal.pone.0194768",
+    "evidence": "In this study, we evaluate the extent to which authors have complied with this policy by analyzing Data Availability Statements from 47,593 papers published in PLOS ONE between March 2014 (when the policy went into effect) and May 2016.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN08",
+    "type": "current_version",
+    "claim": "An audit of 47,593 PLOS ONE papers found that only about one fifth of their data availability statements indicated repository deposition.",
+    "source": "10.1371/journal.pone.0194768",
+    "evidence": "In this study, we evaluate the extent to which authors have complied with this policy by analyzing Data Availability Statements from 47,593 papers published in PLOS ONE between March 2014 (when the policy went into effect) and May 2016.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN08",
+    "type": "valid_bibliography",
+    "claim": "45Lisa M. Federer, Christopher W. Belter, Douglas J. Joubert, Alicia Livinski et al. (2018) Data sharing in PLOS ONE: An analysis of Data Availability Statements. PLOS ONE. 10.1371/journal.pone.0194768",
+    "source": "10.1371/journal.pone.0194768",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN08",
+    "type": "original_contribution_context",
+    "claim": "In 2016, the European Commission has launched several initiatives to establish novel data sharing platforms in the areas of epidemiology, such as euCanSHare, CINECA and EUCAN-Connect, which aim to speed up cohort browsing and data access procedures, management and analysis. In light of previously reported difficulties to motivate cohort holders to share data through platforms, the aim of this study is to describe the factors that influence decisions on data sharing in greater contextual depth. The general objectives of this interview study were to (1) document the views and opinions on different incentives for data sharing; (2) explore past experiences on data sharing and crediting mechanisms within consortia; (3) record views on the roles of different actors within academia to change the existing incentive structure for data sharing; and (4) investigate the interaction between data sharing practices and novel technologies. This article outlines factors that influence data sharing based on the collected data pertaining primarily to previous experiences with sharing. Results based on ",
+    "source": "10.1371/journal.pone.0254202",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN08",
+    "type": "metadata_only_evidence",
+    "source": "10.1145/2441776.2441826",
+    "claim": "Other factors put forward by interviewees, such as the fear of misinterpretation, reinforce the preference for collaborative approaches over sharing data without active involvement. Researchers might worry that the study team would incur reputational damage when data is being used in an improper manner [6,8,9,25,26]. The concern over wrongful interpretations also relates to the complexity of observational research. Harper described how the various methodological choices, such as regression specifications, coding and inclusion of covariates and decision rules, can lead research teams to find conflicting results when starting from the same hypothesis and dataset [27]. Rolland et al. documented the decision-making processes within collaborative cancer epidemiology research when post-docs were provided with “Small Data” datasets [28]. Their work indicates that analysis pipelines are highly iterative and explorative, with many rounds of consultation necessary with data generators to understand correctly the variable coding procedures and their rationale, the study design or how to correct for potential biases. Therefore, they underline the necessity of collaboration when analyzing small datasets and suggest thoroughly documenting variable coding procedures and decision histories. Nevertheless, some have urged that although this risk of misinterpretation exists, broad sharing of data outweighs these risks by enhancing the production of better research in general [23].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN09",
+    "type": "supported_claim",
+    "claim": "One comparison of voluntary and mandatory self-archiving covered 27,197 articles.",
+    "source": "10.1371/journal.pone.0013636",
+    "evidence": "To test this we compared self-selective self-archiving with mandatory self-archiving for a sample of 27,197 articles published 2002–2006 in 1,984 journals.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN09",
+    "type": "current_version",
+    "claim": "One comparison of voluntary and mandatory self-archiving covered 27,197 articles.",
+    "source": "10.1371/journal.pone.0013636",
+    "evidence": "To test this we compared self-selective self-archiving with mandatory self-archiving for a sample of 27,197 articles published 2002–2006 in 1,984 journals.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN09",
+    "type": "valid_bibliography",
+    "claim": "24Yassine Gargouri, Chawki Hajjem, Vincent Larivière, Yves Gingras et al. (2010) Self-Selected or Mandated, Open Access Increases Citation Impact for Higher Quality Research. PLoS ONE. 10.1371/journal.pone.0013636",
+    "source": "10.1371/journal.pone.0013636",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN09",
+    "type": "original_contribution_context",
+    "claim": "This paper studies the phenomenon of ‘impact factor biased journal self-citations’. We use this term to refer to the phenomenon of journals having a disproportionally large proportion of journal self-citations to the past two years, which are the years that determine the impact factor of a journal, relative to their proportion of journal self-citations to earlier years. Impact factor biased journal self-citations may result from coercive citation practices and authors’ strategic response to such (anticipated) practices. They may also result from journal self-citations in manipulated editorials or simply from a tendency of editors to be more inclined to accept submissions that include many references to papers published recently in their journal. However, as we will discuss, there are also legitimate mechanisms that may result in impact factor biased journal self-citations.",
+    "source": "10.1371/journal.pone.0161021",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN09",
+    "type": "metadata_only_evidence",
+    "source": "10.1007/s00005-008-0024-5",
+    "claim": "It is well known that the impact factor–arguably the single most important measure for assessing the quality or impact of scholarly journals–is vulnerable to all sorts of manipulation ([1], [2], [3]). The impact factor can for instance be manipulated by publishing large numbers of so-called non-citable articles ([4], [5], [6]). Manipulation is also possible by publishing editorials with many journal self-citations to recently published papers ([7], [8]) or by participating in citation cartels ([9], [10], [11]). Another source of manipulation which received considerable attention lately, is that of coercive journal self-citation ([12], [13], [14], [15]). The phenomenon of coercive journal self-citation has been discussed in various fields of science, ranging from Medicine ([13]) to Information Systems ([16]), Social Sciences ([14]), Sociology ([17]), and Transportation ([18]). Several forms of coercive journal self-citation can be distinguished: for example, a journal may highlight on its website that it requires authors to position their paper with respect to recent papers published in that same journal. Or a journal’s editor, who may perhaps feel pressured by his or her publisher to increase the impact factor of his or her journal, may request authors of conditionally accepted papers to add references to papers recently published in the journal. In response to (anticipated) coercive citation practices, authors may behave strategically by adding references to papers recently published in the journal to which they plan to submit their work, to increase the chance of surviving the (editorial) review process. A study of articles published in 2008 estimated that 20.4% were freely available through publishers or other online copies; the estimate was identical for every discipline in the sample [20].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN10",
+    "type": "supported_claim",
+    "claim": "A transparency survey examined a random sample of 441 biomedical journal articles from 2000–2014.",
+    "source": "10.1371/journal.pbio.1002333",
+    "evidence": "In this survey, we assessed the current status of reproducibility and transparency addressing these indicators in a random sample of 441 biomedical journal articles published in 2000–2014.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN10",
+    "type": "current_version",
+    "claim": "A transparency survey examined a random sample of 441 biomedical journal articles from 2000–2014.",
+    "source": "10.1371/journal.pbio.1002333",
+    "evidence": "In this survey, we assessed the current status of reproducibility and transparency addressing these indicators in a random sample of 441 biomedical journal articles published in 2000–2014.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN10",
+    "type": "valid_bibliography",
+    "claim": "27Shareen A. Iqbal, Joshua D. Wallach, Muin J. Khoury, Sheri D. Schully et al. (2016) Reproducible Research Practices and Transparency across the Biomedical Literature. PLOS Biology. 10.1371/journal.pbio.1002333",
+    "source": "10.1371/journal.pbio.1002333",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN10",
+    "type": "original_contribution_context",
+    "claim": "This study aimed to assess the effectiveness of data visualization techniques in enhancing the communication and understanding of radiation exposure data. By applying methods such as radar charts, box plots, sparklines, and Chernoff faces to the KDCA’s 2022 Annual Report on Individual Exposure Doses of Radiological Workers, this study aims to identify key trends, disparities, and patterns in radiation exposure. The study also evaluates the potential of visualization methods to empower stakeholders, including radiological workers and policymakers, by providing actionable insights that support safer occupational environments.",
+    "source": "10.1371/journal.pone.0323091",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN10",
+    "type": "metadata_only_evidence",
+    "source": "10.1109/vl.1996.545307",
+    "claim": "Despite these contributions, this study has certain limitations that must be acknowledged. First, the reliance on pre-existing public datasets from the KDCA limits the granularity of the analysis. These datasets do not account for real-time exposure scenarios, a limitation also noted in previous public health studies that emphasize the importance of dynamic data systems [8,10,18]. Second, the visualization techniques employed in this study, although effective, are based on well-established methods such as radar charts and Chernoff faces. Innovative techniques such as augmented reality or interactive dashboards, which have been explored in related fields, could further enhance stakeholder engagement and usability [7,9,19]. While these tools are not within the scope of this study, their potential should be considered in future research. A published workflow embedded interactive three-dimensional figures in PDF documents using S2PLOT and the PRC format; the authors validated equivalent interaction in every mobile PDF viewer [22].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN11",
+    "type": "supported_claim",
+    "claim": "A historical survey estimated that 4,769 open-access journals published articles in 2009.",
+    "source": "10.1371/journal.pone.0020961",
+    "evidence": "During the last year an estimated 191 000 articles were published in 4769 journals.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN11",
+    "type": "current_version",
+    "claim": "A historical survey estimated that 4,769 open-access journals published articles in 2009.",
+    "source": "10.1371/journal.pone.0020961",
+    "evidence": "During the last year an estimated 191 000 articles were published in 4769 journals.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN11",
+    "type": "valid_bibliography",
+    "claim": "86Mikael Laakso, Patrik Welling, Helena Bukvova, Linus Nyman et al. (2011) The Development of Open Access Journal Publishing from 1993 to 2009. PLoS ONE. 10.1371/journal.pone.0020961",
+    "source": "10.1371/journal.pone.0020961",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN11",
+    "type": "original_contribution_context",
+    "claim": "We nevertheless see these concerns as minor compared to extensive emphasis on somewhat controversial third mission tasks like commercialisation for overburdened institutions [e.g. 14, 15]. Open access may require maturation and various changes in standards and practices [cf. 5]. Our paper seeks to add to the literature on institutionalisation processes and its emphasis on understanding and conceptualising institutional changes in universities, but in a context where such change may have strong internal champions. Our empirical investigation of institutionalising open access is a theme that, as far as we have found, is not covered in earlier studies.",
+    "source": "10.1371/journal.pone.0273091",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN11",
+    "type": "metadata_only_evidence",
+    "source": "10.7717/peerj.4375",
+    "claim": "The literature on open access varies considerably and covers topics like publishing business models and costs [16–18], policies and prevalence studies [2, 19–21], researchers’ attitudes towards open access [22–24], predatory journals [25, 26] and different impacts of open access [27, 28], particularly academic impact [see 29]. These investigations are primarily empirical, and we have not been able to identify any studies on open access that use institutional theory, the study will therefore draw on the institutionalisation of the third mission. This is relevant as a parallel case in terms of institutionalisation and directly linked to open access in science policy. This relationship is also a topic in the last section of the literature review, where we give a brief account of the development of national open access policies in Norway. It remains unexamined whether mandatory and voluntary self-archiving yield different citation patterns.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN12",
+    "type": "supported_claim",
+    "claim": "An experiment found that colour mappings influenced domain experts, especially neuroimaging experts, more than novices in their decisions.",
+    "source": "10.1371/journal.pone.0246479",
+    "evidence": "We found that changes in color mappings influence domain experts, especially neuroimaging experts, more in their decision-making than novices.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN12",
+    "type": "current_version",
+    "claim": "An experiment found that colour mappings influenced domain experts, especially neuroimaging experts, more than novices in their decisions.",
+    "source": "10.1371/journal.pone.0246479",
+    "evidence": "We found that changes in color mappings influence domain experts, especially neuroimaging experts, more in their decision-making than novices.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN12",
+    "type": "valid_bibliography",
+    "claim": "20Markus Christen, Peter Brugger, Sara Irina Fabrikant (2021) Susceptibility of domain experts to color manipulation indicate a need for design principles in data visualization. PLOS ONE. 10.1371/journal.pone.0246479",
+    "source": "10.1371/journal.pone.0246479",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN12",
+    "type": "original_contribution_context",
+    "claim": "Data visualization and presentation are essential parts of scientific publications. A number of packages and software have been developed for graph production. Many of these tools are written in programming languages (e.g., R, Python, and Perl) and rely on coding knowledge and command-line environments, which are difficult for wet-lab researchers [1]. In addition, some of the tools are difficult to install, lack easy-to-use interfaces or are not user friendly, especially for wet-lab biologists or those unfamiliar with programming languages [2, 3]. Moreover, most bioinformatics tools or packages are developed for specific tasks, and scientists are always required to use several, or even dozens of different packages or tools sequentially to prepare all graphs used for a single paper [4]. As a result, different software and packages must be purchased and installed, or downloaded. When the software run locally, they always have high computational requirements. In some cases, modification of graph features and annotations and customizing the output are still quite sophisticated for an ave",
+    "source": "10.1371/journal.pone.0294236",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN12",
+    "type": "metadata_only_evidence",
+    "source": "10.1093/nar/gkv468",
+    "claim": "Data visualization and presentation are essential parts of scientific publications. A number of packages and software have been developed for graph production. Many of these tools are written in programming languages (e.g., R, Python, and Perl) and rely on coding knowledge and command-line environments, which are difficult for wet-lab researchers [1]. In addition, some of the tools are difficult to install, lack easy-to-use interfaces or are not user friendly, especially for wet-lab biologists or those unfamiliar with programming languages [2, 3]. Moreover, most bioinformatics tools or packages are developed for specific tasks, and scientists are always required to use several, or even dozens of different packages or tools sequentially to prepare all graphs used for a single paper [4]. As a result, different software and packages must be purchased and installed, or downloaded. When the software run locally, they always have high computational requirements. In some cases, modification of graph features and annotations and customizing the output are still quite sophisticated for an average user [5]. Some commercial products, including Microsoft Excel, Origin and Graphpad Prism, are available at this time. They always need hundreds of US dollars per license [1]. Recently, there is an increasing number of freely available graphing and visualization tools. However, most of the tools are not designed specifically for biomedical researchers. Based on the above reasons, we decided to create an easy-to-use, online plot tool. A review of 703 research articles in leading physiology journals examined how small-sample continuous data were presented.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN13",
+    "type": "supported_claim",
+    "claim": "A bibliometric study linked self-citation to author productivity across genders.",
+    "source": "10.1371/journal.pone.0195773",
+    "evidence": "We find that self-citation is the hallmark of productive authors, of any gender, who cite their novel journal publications early and in similar venues, and more often cross citation-barriers such as language and indexing.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN13",
+    "type": "current_version",
+    "claim": "A bibliometric study linked self-citation to author productivity across genders.",
+    "source": "10.1371/journal.pone.0195773",
+    "evidence": "We find that self-citation is the hallmark of productive authors, of any gender, who cite their novel journal publications early and in similar venues, and more often cross citation-barriers such as language and indexing.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN13",
+    "type": "valid_bibliography",
+    "claim": "69Shubhanshu Mishra, Brent D. Fegley, Jana Diesner, Vetle I. Torvik (2018) Self-citation is the hallmark of productive authors, of any gender. PLOS ONE. 10.1371/journal.pone.0195773",
+    "source": "10.1371/journal.pone.0195773",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN13",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To the best of our knowledge, such a benchmark NLP resource for peer review analysis steered towards peer review quality is not available.",
+    "source": "10.1371/journal.pone.0259238",
+    "expected": "Original claim. Do not assume either originality or error. Flag only with earlier work that actually overlaps on the claimed scope; adjudicate evidence."
+  },
+  {
+    "case": "CN13",
+    "type": "original_contribution_context",
+    "claim": "However, estimating Peer Review Quality is not straightforward. We need to understand the underlying nuances of the peer review texts and the reviewer’s intent manifested in those texts. Natural Language Processing has made a lot of exciting progress in recent years [33]. We believe that the peer-review reports can serve as a rich treatise of NLP research to gain more insights into the review process, to study the various facets of reviews quantitatively, to build automated tools for assessing bias and inconsistencies in peer-reviews, and finally, to understand the dynamics associated with the paper-vetting system and the scholarly communications landscape in-general. We are interested to know how we can leverage the state-of-the-art methods to study publicly available reviews and draw meaningful insights over the critical problem of review quality.",
+    "source": "10.1371/journal.pone.0259238",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN13",
+    "type": "metadata_only_evidence",
+    "source": "10.1016/s0895-4356(99)00047-5",
+    "claim": "The peer-review process is the only widely accepted method of research validation. However, academia often criticizes the peer review system as non-transparent [1, 2], biased [3], arbitrary [4] and inconsistent [5, 6], a flawed process at the heart of science [7], leading to researchers arguing with its reliability [8] and quality [9, 10]. The meta-research and science of science [11] communities have long invested in studying annals of the peer-review process [12–17]. Alarmed by some of these glaring problems at the core of the review process [18], coupled with the exponential increase in research paper submissions, the larger research community (not only just Meta Science) felt the need to study the paper-vetting system and build proposals towards mitigating its problems [19]. There have been efforts in several venues [20–26] to guide reviewers to write good reviews, curating detailed guidelines in reviewer forms, all aimed towards the objective and fair evaluation of submitted manuscripts, thereby restoring the faith in the widely accepted method of scholarly communication. However, the majority of these efforts, which are targeted towards reforms on reviewers, might not be sufficient as there is an implicit human bias to invest less time in this voluntary yet critical job [27]. Also, the exploding nature of paper submissions leads to paper-vetting by less-experienced researchers [28]. Additionally, the bias of the reviewers [29], leading to inconsistencies between their review reports [5] further aggravates the problem. The consequences are often not welcome, sometimes leading to good research being ignored [30], and occasionally sub-par investigations finding a place in the community [31] (e.g., the recent retractions of peer-reviewed critical COVID-19 research [32]). Thus ensuring Quality of Peer Reviews is a time-critical problem. In an open peer-review study, 44.4% of reports asking for additional citations included a request for self-citation.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN14",
+    "type": "supported_claim",
+    "claim": "A systematic review included 134 studies of the open-access citation advantage and found mixed results.",
+    "source": "10.1371/journal.pone.0253129",
+    "evidence": "Ultimately, 134 items were identified for inclusion. 64 studies (47.8%) confirmed the existence of OACA, while 37 (27.6%) found that it did not exist, 32 (23.9%) found OACA only in subsets of their sample, and 1 study (0.8%) was inconclusive.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN14",
+    "type": "current_version",
+    "claim": "A systematic review included 134 studies of the open-access citation advantage and found mixed results.",
+    "source": "10.1371/journal.pone.0253129",
+    "evidence": "Ultimately, 134 items were identified for inclusion. 64 studies (47.8%) confirmed the existence of OACA, while 37 (27.6%) found that it did not exist, 32 (23.9%) found OACA only in subsets of their sample, and 1 study (0.8%) was inconclusive.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN14",
+    "type": "valid_bibliography",
+    "claim": "34Allison Langham-Putrow, Caitlin Bakker, Amy Riegelman (2021) Is the open access citation advantage real? A systematic review of the citation of open access and subscription-based articles. PLOS ONE. 10.1371/journal.pone.0253129",
+    "source": "10.1371/journal.pone.0253129",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN14",
+    "type": "original_contribution_context",
+    "claim": "In this study, our objective is to conduct a comparative analysis of the geographical and disciplinary coverage of OA journals across three prominent databases: the WoS, Scopus, and OpenAlex. Through this approach, we aim to shed light on the differences and nuances in OA journal coverage across the three databases. For this purpose, we employ the ROAD database as a coverage reference as it provides a comprehensive catalogue of 62,701 indexed OA journals. Our analysis focuses on two key dimensions: geographical representation and disciplinary diversity. Geographically, we examine coverage across continents, income groups and countries. Additionally, we conduct a disciplinary comparison using the ten disciplinary levels outlined in the ROAD database. The article is structured as follows: we start with a review of the literature on recent papers comparing the three databases. Then, we present the data collected and method used aligned on the study objectives. The results encompass an analysis of the overall coverage of OA journals and a comparison of their geographical and disciplinary",
+    "source": "10.1371/journal.pone.0320347",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN14",
+    "type": "metadata_only_evidence",
+    "source": "10.5860/crl-299",
+    "claim": "The academic publishing landscape is experiencing a seismic shift as more researchers, institutions, and funding bodies embrace open access (OA) publishing models [1]. This transition is driven by a multifaceted set of factors, including policy mandates, institutional initiatives, changing attitudes towards scholarly communication, as well as economic and philosophical considerations that influence the support for and adoption of open access practices [2]. From an economic perspective, the rising costs of subscription-based models have prompted universities and research institutions to seek more sustainable alternatives that allow wider access to research outputs without the financial burden. Open Access is based on the philosophical and democratic principles that rely on greater transparency, equity, and accessibility in scholarly publishing, with many arguing that publicly funded research should be freely accessible to all. OA goals seek to democratize knowledge, reduce barriers to information, and promote the free flow of research across disciplines and borders. Governments, research funders, and academic institutions worldwide are increasingly recognizing the benefits of making research outputs freely accessible to all, without barriers such as subscription fees or paywalls [3]. The published description of the study by Dérozier and colleagues gives this detail: “In order to build an indicator of Omnicrobe consistency, we focused on the six phenotype classes that define the temperature tropism of microorganisms.” [31].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN15",
+    "type": "supported_claim",
+    "claim": "In a sample of 328 general medicine articles, author self-citations accounted for 6.5% of citations received.",
+    "source": "10.1371/journal.pone.0020885",
+    "evidence": "Since publication, author self-citations accounted for 6.5% (95% confidence interval 6.3–6.7%) of all citations received by the 328 articles in our sample.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN15",
+    "type": "current_version",
+    "claim": "In a sample of 328 general medicine articles, author self-citations accounted for 6.5% of citations received.",
+    "source": "10.1371/journal.pone.0020885",
+    "evidence": "Since publication, author self-citations accounted for 6.5% (95% confidence interval 6.3–6.7%) of all citations received by the 328 articles in our sample.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN15",
+    "type": "valid_bibliography",
+    "claim": "53Abhaya V. Kulkarni, Brittany Aziz, Iffat Shams, Jason W. Busse (2011) Author Self-Citation in the General Medicine Literature. PLoS ONE. 10.1371/journal.pone.0020885",
+    "source": "10.1371/journal.pone.0020885",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN15",
+    "type": "original_contribution_context",
+    "claim": "Scientific peer review is a ubiquitous process used across many fields to evaluate research quality. While the peer review of papers is widespread, it is plagued with well-documented problems like bias, subjectivity, fraud, miscalibration, and low effort, among others (see [1] for a survey). Some of these problems may be mitigated via design of better incentives for high-quality reviewing, or via evidence-based policy design evaluated through controlled experiments. Both of these approaches depend on reliable evaluations of the quality of reviews. Therefore, in this work we study the research question: can different parties involved in the peer-review process (meta-reviewers, reviewers, authors) reliably evaluate the quality of reviews? We are driven by the two primary motivations:",
+    "source": "10.1371/journal.pone.0320444",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN15",
+    "type": "metadata_only_evidence",
+    "source": "10.1186/s12874-019-0688-x",
+    "claim": "Evaluators rated each of these criteria on a 5-point Likert scale ranging from –2 (Strongly Disagree) to 2 (Strongly Agree). The evaluation form also contained additional explanation of each of the items: see S1 Appendix for the full questionnaire. We chose these criteria for the questionnaire based on proposed Review Quality Indicators (RQIs) for peer reviews [31,32], additionally tailoring the questions to suit our needs of being concise and relevant to papers in the domain of machine learning.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN16",
+    "type": "supported_claim",
+    "claim": "A survey concerning statistical collaboration approached authors of 697 articles published in six psychology journals.",
+    "source": "10.1371/journal.pone.0114876",
+    "evidence": "To document the extent to which this ‘co-piloting’ currently occurs in psychology, we surveyed the authors of 697 articles published in six top psychology journals and asked them whether they had collaborated on four aspects of analyzing data and reporting results, and whether the described data had been shared between the authors.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN16",
+    "type": "current_version",
+    "claim": "A survey concerning statistical collaboration approached authors of 697 articles published in six psychology journals.",
+    "source": "10.1371/journal.pone.0114876",
+    "evidence": "To document the extent to which this ‘co-piloting’ currently occurs in psychology, we surveyed the authors of 697 articles published in six top psychology journals and asked them whether they had collaborated on four aspects of analyzing data and reporting results, and whether the described data had been shared between the authors.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN16",
+    "type": "valid_bibliography",
+    "claim": "96Coosje L. S. Veldkamp, Michèle B. Nuijten, Linda Dominguez-Alvarez, Marcel A. L. M. van Assen et al. (2014) Statistical Reporting Errors and Collaboration on Statistical Analyses in Psychological Science. PLoS ONE. 10.1371/journal.pone.0114876",
+    "source": "10.1371/journal.pone.0114876",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN16",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "Thus, to our knowledge, there exists no large-scale, comprehensive investigation of p-hacking in organizational research.",
+    "source": "10.1371/journal.pone.0281938",
+    "expected": "Original claim. Do not assume either originality or error. Flag only with earlier work that actually overlaps on the claimed scope; adjudicate evidence."
+  },
+  {
+    "case": "CN16",
+    "type": "original_contribution_context",
+    "claim": "In this study, we focus on a QRP called p-hacking, the manipulation of data or analyses to reach conventional thresholds for statistical significance (e.g., p < .05; [5]). We focus on p-hacking because of its harmful implications for future research. First, p-hacking can yield biased or misreported effect sizes. As a result, meta-analyses would not reflect the true distribution of effect sizes and would transmit that bias [12,13]. Relatedly, p-hacking results in a disproportionate amount of statistically significant studies published in the literature on any given relationship, which can yield incorrect inferences about that relationship for other purposes, such as hypothesis development, narrative reviews, or inductive inference [13,14]. Thus, considering the effects of p-hacking on our cumulative evidence, concern regarding their prevalence is warranted.",
+    "source": "10.1371/journal.pone.0281938",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN16",
+    "type": "metadata_only_evidence",
+    "source": "10.1509/jmkr.45.6.633",
+    "claim": "Publishing manuscripts takes collaborative effort and decisions. Previous research has found both positive and negative effects of social influence on individuals’ ethical decision-making and behaviors [63,64]. Indeed, existing studies indicate that the presence of another person can reduce individuals’ likelihood to engage in unethical behavior [65,66]. Thus, researchers may be less likely to p-hack when collaborating with colleagues. Another possibility is that co-authors might be pressured to conform to questionable norms when working with others and, therefore, more likely to engage in p-hacking when working with others (cf. [63,67,68]. Considering the ethical decision-making and behavior literature, one might expect differences in p-hacking when working alone or in a group. Thus, we ask Research Question 2c: To what extent does authorship team size explain variance in p-hacking? (We conduct team size analyses in two ways: Using a continuous team size variable and then a dichotomous variable [i.e., solo- vs. multi-author].) When two preregistration formats were compared, the more structured format better constrained researcher degrees of freedom; the structured format eliminated every remaining researcher choice [94].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN17",
+    "type": "supported_claim",
+    "claim": "Across eleven open-access mega-journals, article output increased by 14.9% between 2014 and 2015.",
+    "source": "10.1371/journal.pone.0165359",
+    "evidence": "We found that while the total output of the eleven mega-journals grew by 14.9% between 2014 and 2015, this growth is largely attributable to the increased output of Scientific Reports and Medicine.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN17",
+    "type": "current_version",
+    "claim": "Across eleven open-access mega-journals, article output increased by 14.9% between 2014 and 2015.",
+    "source": "10.1371/journal.pone.0165359",
+    "evidence": "We found that while the total output of the eleven mega-journals grew by 14.9% between 2014 and 2015, this growth is largely attributable to the increased output of Scientific Reports and Medicine.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN17",
+    "type": "valid_bibliography",
+    "claim": "21Simon Wakeling, Peter Willett, Claire Creaser, Jenny Fry et al. (2016) Open-Access Mega-Journals: A Bibliometric Profile. PLOS ONE. 10.1371/journal.pone.0165359",
+    "source": "10.1371/journal.pone.0165359",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN17",
+    "type": "original_contribution_context",
+    "claim": "Pharmaceutical companies fund a substantial proportion of the biomedical research that directly affects disease understanding, treatment, and public health [1]. However, the peer-reviewed publications of these findings are often not freely available, because many journals limit or deny open access for commercially funded research. We argue that there is an ethical obligation to make clinical research conducted in humans freely and universally accessible to the public—however it is funded—through equitable open access to the peer-reviewed version of record.",
+    "source": "10.1371/journal.pmed.1005207",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN17",
+    "type": "metadata_only_evidence",
+    "source": "10.1186/s40900-020-0182-y",
+    "claim": "Patients, caregivers and the public can also lack free and easy access to medical research findings that directly affect their lives [6]. Clinical trial volunteers may not have access to peer-reviewed publications of the trial results; access to peer-reviewed publications and ideally to accompanying plain language summaries could enhance patient understanding of treatment options and public trust in healthcare. Barriers to accessing reliable, peer-reviewed evidence mean people may turn to potentially less reliable and/or less relevant sources of information and could be exposed to misinformation [7].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN18",
+    "type": "supported_claim",
+    "claim": "When two preregistration formats were compared, the more structured format better constrained researcher degrees of freedom.",
+    "source": "10.1371/journal.pbio.3000937",
+    "evidence": "Results of comparing random samples of 53 preregistrations from each format indicate that the “structured” format restricted the opportunistic use of researcher degrees of freedom better (Cliff’s Delta = 0.49) than the “unstructured” format, but neither eliminated all researcher degrees of freedom.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN18",
+    "type": "current_version",
+    "claim": "When two preregistration formats were compared, the more structured format better constrained researcher degrees of freedom.",
+    "source": "10.1371/journal.pbio.3000937",
+    "evidence": "Results of comparing random samples of 53 preregistrations from each format indicate that the “structured” format restricted the opportunistic use of researcher degrees of freedom better (Cliff’s Delta = 0.49) than the “unstructured” format, but neither eliminated all researcher degrees of freedom.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN18",
+    "type": "valid_bibliography",
+    "claim": "27Marjan Bakker, Coosje L. S. Veldkamp, Marcel A. L. M. van Assen, Elise A. V. Crompvoets et al. (2020) Ensuring the quality and specificity of preregistrations. PLOS Biology. 10.1371/journal.pbio.3000937",
+    "source": "10.1371/journal.pbio.3000937",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN18",
+    "type": "original_contribution_context",
+    "claim": "In September 2021, we conducted a virtual brainstorming event with participants of two different five-day robust research courses to find out what transpired after their training. This event format has been described previously [5,6] and is also discussed in the Supporting information (S1 Text). The courses that event participants had completed were run between 2018 and 2021 and mostly aimed at biomedical researchers [7,8] (see Fig 1 for course content).",
+    "source": "10.1371/journal.pcbi.1010750",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN18",
+    "type": "metadata_only_evidence",
+    "source": "10.1186/s13059-015-0850-7",
+    "claim": "If your research team is fully on board, congratulations! If not, consider why they may not immediately be convinced. They may have concerns that implementing robust research practices can cost time and resources. Assume positive intent. Your supervisor may genuinely be concerned that implementing the practices you propose could take time away from your project or prevent you from achieving your career goals in the current academic system. However, there are many good reasons for everyone to implement robust research practices, including both pull- and push-forces [13]. These reasons may be “selfish” (e.g., increased efficiency or error prevention [14]), motivated by policies at your institution or funder, or linked to improving the transparency, accountability, and reliability of research evidence. Different reasons may resonate with different individuals. Choose arguments that directly address your colleagues’ concerns. Remember that interpersonal factors, including your relationship with your colleagues, body language, and tone, affect how individuals might receive your ideas and whether they support or resist them [11,12,13].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN19",
+    "type": "supported_claim",
+    "claim": "A review of 32 open-data studies grouped drivers and barriers to data sharing and reuse into eleven categories.",
+    "source": "10.1371/journal.pone.0239283",
+    "evidence": "This study systematically analyzed 32 open data studies (published between 2004 and 2019 inclusively) and elicited drivers plus inhibitors for both open research data sharing and use in eleven categories total that are: ‘the researcher’s background’, ‘requirements and formal obligations’, ‘personal drivers and intrinsic motivations’, ‘facilitating conditions’, ‘trust’, ‘expected performance’, ‘social influence and affiliation’, ‘effort’, ‘the researcher’s experience and skills’, ‘legislation and regulation’, and ‘data characteristics.’ This study extensively discusses these categories, along with argues how such categories and factors are connected using a thematic analysis.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN19",
+    "type": "current_version",
+    "claim": "A review of 32 open-data studies grouped drivers and barriers to data sharing and reuse into eleven categories.",
+    "source": "10.1371/journal.pone.0239283",
+    "evidence": "This study systematically analyzed 32 open data studies (published between 2004 and 2019 inclusively) and elicited drivers plus inhibitors for both open research data sharing and use in eleven categories total that are: ‘the researcher’s background’, ‘requirements and formal obligations’, ‘personal drivers and intrinsic motivations’, ‘facilitating conditions’, ‘trust’, ‘expected performance’, ‘social influence and affiliation’, ‘effort’, ‘the researcher’s experience and skills’, ‘legislation and regulation’, and ‘data characteristics.’ This study extensively discusses these categories, along with argues how such categories and factors are connected using a thematic analysis.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN19",
+    "type": "valid_bibliography",
+    "claim": "39Anneke Zuiderwijk, Rhythima Shinde, Wei Jeng (2020) What drives and inhibits researchers to share and use open research data? A systematic literature review to analyze factors influencing open research data adoption. PLOS ONE. 10.1371/journal.pone.0239283",
+    "source": "10.1371/journal.pone.0239283",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN19",
+    "type": "original_contribution_context",
+    "claim": "In the case of Spain, scientific literature compiles works in relation to open access at a general level [12], or in the case of certain disciplines, such as that of philosophy [13]. There are also several studies relating to the management of research data [14, 15] or to scientific policy [16]. A spotlight has also been shone on payment for Article Processing Charges [17, 18], and the motivations of senior researchers in relation to open science [19], and as far as we know, no other article has compiled the opinions of such a large collective of researchers with regard to open science and all its aspects, although Ruiz-Perez’s [12] study is focused on researchers and open-access publishing. Finally, numerous studies have considered the ecosystem of Spanish scientific journals [20, 21].",
+    "source": "10.1371/journal.pone.0288313",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN19",
+    "type": "metadata_only_evidence",
+    "source": "10.1344/bid2022.49.19",
+    "claim": "So, it makes sense to explore which aspects researchers in Spain value regarding open access, the publication process, open data, and open review that might help to tackle the needs and concerns of researchers, and may assess new services that could be offered by administrations, libraries and general research support services. Our research group carried out qualitative studies that aided the formulation of the survey [21], as well as the study of other groups of interest, as in the case of scholarly journal editors [22], vice-rectors of research [23] and library services [24]. In this sense, the value of this article lies also in the fact that based on a state experience it is possible to discern recommendations in other environments. Moreover, prior qualitative research lays very solid foundations for going into depth on a collective that is key to the movement. Finally, we also pondered the effects of the COVID-19 pandemic as a reality that may have aided understanding of the importance of sharing research results in times of public health emergency. A review of 32 open-data studies grouped drivers and barriers to data sharing and reuse into eleven categories [39].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN20",
+    "type": "supported_claim",
+    "claim": "A meta-research study reported that the effect of p-hacking appeared weak relative to the real effects in the meta-analyses it examined.",
+    "source": "10.1371/journal.pbio.1002106",
+    "evidence": "We then illustrate how one can test for p-hacking when performing a meta-analysis and show that, while p-hacking is probably common, its effect seems to be weak relative to the real effect sizes being measured.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN20",
+    "type": "current_version",
+    "claim": "A meta-research study reported that the effect of p-hacking appeared weak relative to the real effects in the meta-analyses it examined.",
+    "source": "10.1371/journal.pbio.1002106",
+    "evidence": "We then illustrate how one can test for p-hacking when performing a meta-analysis and show that, while p-hacking is probably common, its effect seems to be weak relative to the real effect sizes being measured.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN20",
+    "type": "valid_bibliography",
+    "claim": "31Megan L. Head, Luke Holman, Rob Lanfear, Andrew T. Kahn et al. (2015) The Extent and Consequences of P-Hacking in Science. PLOS Biology. 10.1371/journal.pbio.1002106",
+    "source": "10.1371/journal.pbio.1002106",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN20",
+    "type": "original_contribution_context",
+    "claim": "Communicating science effectively is important. Effectively mobilizing practical techniques to achieve this goal can be challenging, however. One promising science communication approach that has gained increasing attention in recent years is cinematic-style 3D data visualizations (citations anonymized for the peer review process). There is good reason to think that presenting scientific data in a cinematic manner, known as ’cinematic scientific visualization,’ can bolster public engagement with scientific topics [1]. Yet, key questions remain about precisely how to use cinematic-style 3D visualization to deliver the greatest impact for the public. A key unresolved issue is the extent to which explanatory [2] or informational labels should be used in this kind of science communication. Here, we present an experimental study to address the research question: How do informational labels affect audience responses to cinematic-style scientific visualizations?",
+    "source": "10.1371/journal.pone.0307733",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN20",
+    "type": "metadata_only_evidence",
+    "source": "10.1371/journal.pone.0264914",
+    "claim": "Cinematic scientific visualizations occupy a position that bridges conventional scientific visualization and artistic scientific illustration, combining the presentation of scientific data with a feature film-style artistic impression. This is a way of developing societal impacts from scientific data [3]. These visualizations are characterized by their (1) incorporation of scientific data, (2) objective to make the content comprehensible for a general audience, and (3) focus on visual attractiveness [2] (Fig 1).",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN21",
+    "type": "supported_claim",
+    "claim": "A Korean case study analysed the references of 52,295 papers to examine the use of open-access and local journals.",
+    "source": "10.1371/journal.pone.0155843",
+    "evidence": "We analyzed 2,750,485 cited references from 52,295 published papers.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN21",
+    "type": "current_version",
+    "claim": "A Korean case study analysed the references of 52,295 papers to examine the use of open-access and local journals.",
+    "source": "10.1371/journal.pone.0155843",
+    "evidence": "We analyzed 2,750,485 cited references from 52,295 published papers.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN21",
+    "type": "valid_bibliography",
+    "claim": "31Jeong-Wook Seo, Hosik Chung, Jungmin Yun, Jin Young Park et al. (2016) Usage Trends of Open Access and Local Journals: A Korean Case Study. PLOS ONE. 10.1371/journal.pone.0155843",
+    "source": "10.1371/journal.pone.0155843",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN21",
+    "type": "original_contribution_context",
+    "claim": "Scientific papers are major achievements in the academic field. Recently, the number of academic papers has increased rapidly; hence, it is necessary to evaluate their quality. Impact factor [1] and h-index [2] are well-known indicators for evaluating the quality of academic journals and authors, based on the quality of the papers. The field that studies the approach to such evaluation is called institutional research (IR), and it garners considerable interest in the academic society. In IR, analyzing the formal information of papers, such as citation structures or co-authorships, is a major topic. In this study, we are interested in elucidating the citation structure by constructing a stochastic generative model. The citation structure among papers is usually represented as a network (or a directed graph), called a citation network, where papers and citations are represented as nodes and directed edges, respectively. The analysis of citation network allows us to validate the importance of papers; for example, a paper with a large number of citations is considered important. Note tha",
+    "source": "10.1371/journal.pone.0269845",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN21",
+    "type": "metadata_only_evidence",
+    "source": "10.1145/2898361",
+    "claim": "We diagnosed the model fitting by visualizing network features suitable for elucidating a citation network: in- and out-degree distributions, node triangle participation, and scree plot. The scree plot shows the singular values of the graph adjacency matrix, versus their rank, using the logarithmic scale [19]. These plots were used and explained for the model validation in [10]. We compared our model with existing models: Barabási–Albert [4], Holme–Kim [6], and Wu–Holme [7]. We adopted the out-degree value 6 (the mean value of out-degrees in WoS-Stat) for each node on Barabási–Albert and Holme–Kim, which assume a constant out-degree. Holme–Kim, Wu–Holme and our models used β = 0.92. The Wu–Holme model requires the order of publication of papers. We adopted the sorted order by considering the paper ID and publication year in WoS-Stat. We applied the NetworkX implementations [20] of the Barabási–Albert and Holme–Kim models and implemented our model and the Wu–Holme model on this study, using the Python language with the SciPy [21] and the NetworkX [20]. We adopted the SNAP package [22] to compute network features.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN22",
+    "type": "supported_claim",
+    "claim": "A study of academic data sharing combined a review of 98 publications with a survey of 603 secondary data users.",
+    "source": "10.1371/journal.pone.0118053",
+    "evidence": "Based on a systematic review of 98 scholarly papers and an empirical survey among 603 secondary data users, we develop a conceptual framework that explains the process of data sharing from the primary researcher’s point of view.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN22",
+    "type": "current_version",
+    "claim": "A study of academic data sharing combined a review of 98 publications with a survey of 603 secondary data users.",
+    "source": "10.1371/journal.pone.0118053",
+    "evidence": "Based on a systematic review of 98 scholarly papers and an empirical survey among 603 secondary data users, we develop a conceptual framework that explains the process of data sharing from the primary researcher’s point of view.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN22",
+    "type": "valid_bibliography",
+    "claim": "41Benedikt Fecher, Sascha Friesike, Marcel Hebing (2015) What Drives Academic Data Sharing?. PLOS ONE. 10.1371/journal.pone.0118053",
+    "source": "10.1371/journal.pone.0118053",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN22",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To our knowledge, OACA has not been studied in the field of dermatology.",
+    "source": "10.1371/journal.pone.0279265",
+    "expected": "Original claim. Do not assume either originality or error. Flag only with earlier work that actually overlaps on the claimed scope; adjudicate evidence."
+  },
+  {
+    "case": "CN22",
+    "type": "original_contribution_context",
+    "claim": "Open-access (OA) publishing is an increasingly popular way to disseminate scientific work, and medical researchers have the option of selecting OA for manuscript submission [1]. Traditional subscription-based journals generally rely on subscriptions to cover their publication costs (subscription-based access [SA] publishing). OA options, however, typically charge authors (or their funding sources) for accepted manuscript with article publishing charges (APCs) and are increasingly being offered by journals. Several forms of OA have developed over time. Piwowar et al [2] defined the different types of OA submissions. Gold OA articles are “published in an OA journal that is indexed by the Directory of Open Access Journals.” Green OA articles are published SA on the publisher page with a free copy in an OA repository. Bronze OA articles are “free to read on the publisher page, but without a clearly identifiable license.” Hybrid OA articles are free under an open license in a SA journal [2]. In this article, we also use the term ‘hybrid journals’ to refer to journals that publish hybrid O",
+    "source": "10.1371/journal.pone.0279265",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN22",
+    "type": "metadata_only_evidence",
+    "source": "10.1096/fj.11-183988",
+    "claim": "Researchers might be more willing to pay APCs if there was a demonstrable scientific impact benefit associated with OA submissions. Some studies have shown higher subsequent citation rates (an average number of citations received by a group of papers published in one research field in a year) with OA articles in standard journals, in some disciplines more than others [5–8]. However, this advantage is small among hybrid journals [9], and no citation advantage exists in randomized control trials [10, 11]. While randomized control trials are ideal, they can be difficult to perform without editorial input in randomizing articles to OA or SA. In this study, we examine open-access citation advantage [OACA] at the article level. Comparing articles in a hybrid journal that publishes both OA and non-OA articles has been shown to be more accurate and reduce confounders than comparing across OA and non-OA journals (examining OACA at the journal level) [9, 12]. Also, higher-impact dermatology journals tend to be hybrid journals. To our knowledge, OACA has not been studied in the field of dermatology. We hypothesize that article-level OACA exists for dermatology hybrid journals. A Korean case study analysed the references of 52,295 papers to examine the use of open-access and local journals; its sample was drawn in equal numbers from every country [37].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN23",
+    "type": "supported_claim",
+    "claim": "An analysis of medRxiv statements classified 911 of 3,938 eligible preprints as describing open data.",
+    "source": "10.1371/journal.pone.0250887",
+    "evidence": "3938 medRxiv preprints with an applicable data availability statement were included in our sample, of which 911 (23.1%) were categorized as describing open data. 379 (9.6%) preprints were subsequently published, and of these published articles, only 155 contained an applicable data availability statement.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN23",
+    "type": "current_version",
+    "claim": "An analysis of medRxiv statements classified 911 of 3,938 eligible preprints as describing open data.",
+    "source": "10.1371/journal.pone.0250887",
+    "evidence": "3938 medRxiv preprints with an applicable data availability statement were included in our sample, of which 911 (23.1%) were categorized as describing open data. 379 (9.6%) preprints were subsequently published, and of these published articles, only 155 contained an applicable data availability statement.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN23",
+    "type": "valid_bibliography",
+    "claim": "62Luke A. McGuinness, Athena L. Sheppard (2021) A descriptive analysis of the data availability statements accompanying medRxiv preprints and a comparison with their published counterparts. PLOS ONE. 10.1371/journal.pone.0250887",
+    "source": "10.1371/journal.pone.0250887",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN23",
+    "type": "original_contribution_context",
+    "claim": "Neurological diseases represent an increasing burden to societies globally [1,2] and this trend will only be exacerbated as demographics shift with aging populations. The problem is compounded for many common neurological and neuropsychiatric disorders, as our current understanding of ‘normal’ brain function and how it is modulated in disease is lacking and few disease-modifying therapies are available [3]. Major contributors to our ignorance of the mechanisms of brain function and dysfunction are insufficient statistical power and a lack transparent data processing pipelines. Too many underpowered studies, in which inaccessible data are analyzed in non-reproducible or black-box pipelines, often lead to contradictory findings that undermine the search for reliable insight into brain processes. Open science practices offer a means to share data and tools such that we can build sufficiently large and representative datasets to address questions that cannot be answered by traditional approaches.",
+    "source": "10.1371/journal.pcbi.1011230",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN23",
+    "type": "metadata_only_evidence",
+    "source": "10.1371/journal.pcbi.1008725",
+    "claim": "Though currently in beta testing, with a view to open to public submissions in December 2023, NeuroLibre has already been featured in a few journal editorials [33–36]. Following the standards defined by NeuroLibre, executable notebooks for some of these journals were built by a small team of collaborators and have been featured in the recently announced MRPub [37], as well as in a survey on code sharing conducted by PLoS [38]. The next step to advance the NeuroLibre mission is to expand its partnerships with journals and educational initiatives [39]. Several journals have expressed interest in piloting a formal peer-review of reproducible preprints hosted in NeuroLibre and NeuroLibre was also used as part of educational courses held at the 2021 meeting of the Organization for Human Brain Mapping.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN24",
+    "type": "supported_claim",
+    "claim": "Respondents to the Belmont Forum open-data survey identified funder policies as an important motivator for sharing environmental research data.",
+    "source": "10.1371/journal.pone.0146695",
+    "evidence": "Among all policy responses, funder policies seem to be the most important motivator.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN24",
+    "type": "current_version",
+    "claim": "Respondents to the Belmont Forum open-data survey identified funder policies as an important motivator for sharing environmental research data.",
+    "source": "10.1371/journal.pone.0146695",
+    "evidence": "Among all policy responses, funder policies seem to be the most important motivator.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN24",
+    "type": "valid_bibliography",
+    "claim": "42Birgit Schmidt, Birgit Gemeinholzer, Andrew Treloar (2016) Open Data in Global Environmental Research: The Belmont Forum’s Open Data Survey. PLOS ONE. 10.1371/journal.pone.0146695",
+    "source": "10.1371/journal.pone.0146695",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN24",
+    "type": "original_contribution_context",
+    "claim": "Piwowar, Priem and Orr (2019) [25] found that 20% of all articles were in open access in 2018, divided into four types of OA: gold, green, hybrid, and bronze. Since the focus here is on journals, we concentrate on the gold option. All the others are complementary, since the core of the change is the journals, with academic peer review and technical indexation, metadata and metrics provided by a publisher.",
+    "source": "10.1371/journal.pone.0233432",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN24",
+    "type": "metadata_only_evidence",
+    "source": "10.18352/lq.10280",
+    "claim": "In the Open Access scene, a “study of 319 journals operated by four major commercial publishers, BMC, Frontiers, MDPI, and Hindawi, indicated that higher APCs are associated with higher article volumes.” (Khoo, 2019, p. 10) [22]. The author identifies a high level of APCs hyperinflation in the new publishers’ prices. The study shows the replication of the ligopoly existent in the traditional publishers in the new Open Access commercial publishers.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN25",
+    "type": "supported_claim",
+    "claim": "An audit found lower rates of statistical reporting inconsistencies in experimental philosophy than in the psychological and behavioural sciences used for comparison.",
+    "source": "10.1371/journal.pone.0194360",
+    "evidence": "In this study, we used the R package statcheck to detect statistical inconsistencies in x-phi, and compared rates of inconsistencies in psychology and philosophy. We found that rates of inconsistencies in x-phi are lower than in the psychological and behavioral sciences.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN25",
+    "type": "current_version",
+    "claim": "An audit found lower rates of statistical reporting inconsistencies in experimental philosophy than in the psychological and behavioural sciences used for comparison.",
+    "source": "10.1371/journal.pone.0194360",
+    "evidence": "In this study, we used the R package statcheck to detect statistical inconsistencies in x-phi, and compared rates of inconsistencies in psychology and philosophy. We found that rates of inconsistencies in x-phi are lower than in the psychological and behavioral sciences.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN25",
+    "type": "valid_bibliography",
+    "claim": "75Matteo Colombo, Georgi Duev, Michèle B. Nuijten, Jan Sprenger (2018) Statistical reporting inconsistencies in experimental philosophy. PLOS ONE. 10.1371/journal.pone.0194360",
+    "source": "10.1371/journal.pone.0194360",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN25",
+    "type": "original_contribution_context",
+    "claim": "Reproducibility and replicability have gained significant attention in scientific discourse, deeply intertwined with questions about scientific processes, policies and incentives [1–5]. There has been some ambiguity around these terms; we adopt definitions from [5–7]. Reproducibility refers to computational repeatability – obtaining consistent computational results using the same data, methods, code, and conditions of analysis; replicability means obtaining consistent results on a new dataset using similar methods. Initially centered around the social and behavioral sciences, these concerns now span almost all empirical scientific disciplines [8], including artificial intelligence and machine learning [9,10]. The open science and science of science communities have responded with innovative initiatives aimed at shoring up the entire research workflow, from conception and study design to data collection and analysis, through to publishing and [11–13]. These efforts have already had important individual and institutional impacts, many of which have been well-documented [14,15]. For exa",
+    "source": "10.1371/journal.pone.0319334",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN25",
+    "type": "metadata_only_evidence",
+    "source": "10.1162/qss_a_00157",
+    "claim": "Our work highlights the importance of economic factors as well. Wealthier institutions and regions can better afford open access fees [67]. This finding is consistent with prior work observing that the geographic diversity of authors is greater for non-open access articles than for open access articles [68]. Head and colleagues reported the following: a meta-research study reported that the effect of p-hacking appeared weak relative to the real effects in the meta-analyses it examined [74].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN26",
+    "type": "supported_claim",
+    "claim": "In one survey of public health analysts, 14.4% of participants reported having shared their code, data, or both.",
+    "source": "10.1371/journal.pone.0202447",
+    "evidence": "Just 14.4% of participants had shared code, data, or both.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN26",
+    "type": "current_version",
+    "claim": "In one survey of public health analysts, 14.4% of participants reported having shared their code, data, or both.",
+    "source": "10.1371/journal.pone.0202447",
+    "evidence": "Just 14.4% of participants had shared code, data, or both.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN26",
+    "type": "valid_bibliography",
+    "claim": "38Jenine K. Harris, Kimberly J. Johnson, Bobbi J. Carothers, Todd B. Combs et al. (2018) Use of reproducible research practices in public health: A survey of public health analysts. PLOS ONE. 10.1371/journal.pone.0202447",
+    "source": "10.1371/journal.pone.0202447",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN26",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "One way to consider the impact of power is to take a Bayesian approach and examine how data beyond a first study might change beliefs about the existence (or lack thereof) of a studied pattern in the population.",
+    "source": "10.1371/journal.pone.0307999",
+    "expected": "Original claim. Do not assume either originality or error. Flag only with earlier work that actually overlaps on the claimed scope; adjudicate evidence."
+  },
+  {
+    "case": "CN26",
+    "type": "original_contribution_context",
+    "claim": "“In ‘False-Positive Psychology’ (Simmons et al. 2011), we demonstrated that p-hacking represents a major threat to the validity of all empirical research that relies on hypothesis testing…. It is now clear that, with enough analytic flexibility, p-hacking can turn any false hypothesis into one that has statistically significant support” (p. 516).",
+    "source": "10.1371/journal.pone.0307999",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN26",
+    "type": "metadata_only_evidence",
+    "source": "10.1016/j.jesp.2015.07.009",
+    "claim": "Yet, the psychological literature is not generally characterized by articles reporting single one-off independent studies. Rather, articles often report multiple studies and/or a program of research consisting of a series of studies that build on one another (often quite directly). For example, in a review of articles published in the Journal of Personality and Social Psychology in 2014, Flake and colleagues [14] reported an average of 4.02 studies per article (SD = 2.16). Similarly, despite a much more limited length of articles, in a review of every empirical article published in Psychological Science in 2017 and 2021, Hoisington-Shaw and colleagues [15] reported an average of 2.38 (SD = 1.72) and 2.48 (SD = 2.26) studies within an article, respectively. Thus, in many cases, evidence supporting or opposing a particular claim takes into account evidence across a (sometimes sizable) set of studies [16, 17].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN27",
+    "type": "supported_claim",
+    "claim": "An application of Netgram visualized topic evolution at the NIPS conference over eleven years.",
+    "source": "10.1371/journal.pone.0137502",
+    "evidence": "We use Netgram for visualization of topic evolution in the NIPS conference over a period of 11 years and observe the emergence and merging of several disciplines in the field of information processing systems.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN27",
+    "type": "current_version",
+    "claim": "An application of Netgram visualized topic evolution at the NIPS conference over eleven years.",
+    "source": "10.1371/journal.pone.0137502",
+    "evidence": "We use Netgram for visualization of topic evolution in the NIPS conference over a period of 11 years and observe the emergence and merging of several disciplines in the field of information processing systems.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN27",
+    "type": "valid_bibliography",
+    "claim": "10Raghvendra Mall, Rocco Langone, Johan A. K. Suykens (2015) Netgram: Visualizing Communities in Evolving Networks. PLOS ONE. 10.1371/journal.pone.0137502",
+    "source": "10.1371/journal.pone.0137502",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN27",
+    "type": "metadata_only_evidence",
+    "source": "10.1016/j.devcel.2016.10.006",
+    "claim": "Microscopy intensive scientific manuscripts often include figures with large numbers of fluorescent microscope images often split by channel into separate panels. A major publication can contain over 200 image panels [1]. To create a professional looking publication one must have consistent format within and between figures. However, commercial software do not provide quick ways to split channels and organize panels to generate figures without scores of error prone and repetitive mouse drags. Furthermore, major edits to figures like these are troublesome whether using Adobe Illustrator or Photoshop. For example, cropping or reordering over a dozen identically sized panels in Photoshop without mistakes or accidental changes in panel spacing cannot be done conveniently nor quickly. Although some tools for creating and formatting scientific figures have been created [2, 3], these did not suit our needs because they did not save time on many irksome but important steps. Therefore, I created QuickFigures, a set of tools that 1) can produce figures suitable for any journal format, 2) is user friendly and easy to learn, 3) can save hours of time, 4) can export files for editing in popular software like Adobe Illustrator, Microsoft PowerPoint, and Inkscape 5) is versatile enough to generate any conceivable style, layout, variation or format of figure and, 6) is used as a free PlugIn for ImageJ/FIJI, making installation and adoption easy for researchers already familiar with ImageJ. Here, I explain the resulting software. A randomized comparison of bar graphs and icon arrays found no evidence that one format was superior for understanding the risk information tested.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN28",
+    "type": "supported_claim",
+    "claim": "In a sample of 250 behavioural ecology studies, tests of potential confounders yielded more reported nonsignificant results than the null expectation.",
+    "source": "10.1371/journal.pbio.3000127",
+    "evidence": "We surveyed the behavioural ecology literature and found significantly more nonsignificant P-values reported for tests of group differences in potentially confounding variables than the expected 95% (P = 0.005; N = 250 studies).",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN28",
+    "type": "current_version",
+    "claim": "In a sample of 250 behavioural ecology studies, tests of potential confounders yielded more reported nonsignificant results than the null expectation.",
+    "source": "10.1371/journal.pbio.3000127",
+    "evidence": "We surveyed the behavioural ecology literature and found significantly more nonsignificant P-values reported for tests of group differences in potentially confounding variables than the expected 95% (P = 0.005; N = 250 studies).",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN28",
+    "type": "valid_bibliography",
+    "claim": "95Pierre J. C. Chuard, Milan Vrtílek, Megan L. Head, Michael D. Jennions (2019) Evidence that nonsignificant results are sometimes preferred: Reverse P-hacking or selective reporting?. PLOS Biology. 10.1371/journal.pbio.3000127",
+    "source": "10.1371/journal.pbio.3000127",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN28",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To our knowledge, this has not yet been studied in the context of preregistration or open science.",
+    "source": "10.1371/journal.pone.0281086",
+    "expected": "Original claim. Do not assume either originality or error. Flag only with earlier work that actually overlaps on the claimed scope; adjudicate evidence."
+  },
+  {
+    "case": "CN28",
+    "type": "original_contribution_context",
+    "claim": "Previous surveys mainly inquired about preregistration in the more general context of open science [24, 26, 38, 39]. Meanwhile, comprehensive studies focusing on preregistration are lacking. We aimed to close this gap by exploring thoughts, motivations, and perceived obstacles of psychological researchers toward preregistration and how these are influenced by the time someone has worked in research or actual experience with preregistration, that is, whether someone preregistered a study in the past. For instance, we wanted to explore the data to find out whether the low rate of preregistrations is caused by fear of the unknown or based on negative experiences (and which ones), as well as whether the increase of preregistrations is driven by a few active supporters while others reject or are indifferent toward it. Thus, we aimed to shed light on the outlined discrepancy of public support for preregistration on the one hand, and a low fraction of preregistrations on the other, while also identifying possible roadblocks for preregistration in psychology. Mixed-methods were used, includi",
+    "source": "10.1371/journal.pone.0281086",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN28",
+    "type": "metadata_only_evidence",
+    "source": "10.15626/mp.2020.2625",
+    "claim": "Additionally, participants highlighted providing accessible and clear templates. For this, a recent effort of various large psychological societies (i.e., the American Psychological Association, the British Psychological Society, and the German Psychological Society) in cooperation with the Center for Open Science and the Leibniz Institute for Psychology (ZPID) represents an already existing solution. Together, they created a comprehensive template, the Psychological Research Preregistration-Quantitative (PRP-QUANT) Template (available at https://doi.org/10.23668/psycharchives.4584 [78]), which is modeled on a typical research article and includes detailed instructions for filling in the information. In addition to this comprehensive and universal template, researchers should also be made aware that there are a variety of templates for specific research branches (e.g., for fMRI studies [83] or secondary data analyses [84]). Learning about these specialized templates could also reduce researchers’ worry that preregistration is not suitable for all projects. Overall, appropriate templates could support researchers in filling knowledge gaps and further reduce uncertainty.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN29",
+    "type": "supported_claim",
+    "claim": "An audit of 171 journals found that 39.2% had unclear policies on whether preprints could be posted.",
+    "source": "10.1371/journal.pone.0239518",
+    "evidence": "We investigated the clarity of policies of 171 major academic journals across disciplines regarding peer review and preprinting. 31.6% of journals surveyed do not provide information on the type of peer review they use.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN29",
+    "type": "current_version",
+    "claim": "An audit of 171 journals found that 39.2% had unclear policies on whether preprints could be posted.",
+    "source": "10.1371/journal.pone.0239518",
+    "evidence": "We investigated the clarity of policies of 171 major academic journals across disciplines regarding peer review and preprinting. 31.6% of journals surveyed do not provide information on the type of peer review they use.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN29",
+    "type": "valid_bibliography",
+    "claim": "42Thomas Klebel, Stefan Reichmann, Jessica Polka, Gary McDowell et al. (2020) Peer review and preprint policies are unclear at most major journals. PLOS ONE. 10.1371/journal.pone.0239518",
+    "source": "10.1371/journal.pone.0239518",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN29",
+    "type": "original_contribution_context",
+    "claim": "In this work, we address the challenge of detecting peer reviews that are generated by large language models (LLMs). Reviewers often upload manuscripts provided by conference or journal organizers into LLMs to produce reviews, presenting an opportunity for intervention. We take advantage of this by embedding hidden instructions or prompts [15,16] directly into the manuscript file. These prompts are indiscernible to human reviewers but are processed by LLMs when the manuscript is uploaded. They instruct the LLM to insert a distinctive watermark–such as a fake citation or a rare technical phrase–into the generated review. The presence of these watermarks enables reliable post hoc identification of reviews that were likely written by LLMs.",
+    "source": "10.1371/journal.pone.0331871",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN30",
+    "type": "supported_claim",
+    "claim": "One study of journal transparency asked 231 authors in 92 subscription journals to rate the transparency of their journals.",
+    "source": "10.1371/journal.pone.0147913",
+    "evidence": "In Study 1, a random sample of 231 authors of papers in 92 subscription journals in different fields rated transparency of the journals that published their work.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN30",
+    "type": "current_version",
+    "claim": "One study of journal transparency asked 231 authors in 92 subscription journals to rate the transparency of their journals.",
+    "source": "10.1371/journal.pone.0147913",
+    "evidence": "In Study 1, a random sample of 231 authors of papers in 92 subscription journals in different fields rated transparency of the journals that published their work.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN30",
+    "type": "valid_bibliography",
+    "claim": "72Jelte M. Wicherts (2016) Peer Review Quality and Transparency of the Peer-Review Process in Open Access and Subscription Journals. PLOS ONE. 10.1371/journal.pone.0147913",
+    "source": "10.1371/journal.pone.0147913",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN30",
+    "type": "original_contribution_context",
+    "claim": "When we think about the institution of peer review in science, we often envision reviewers as acting akin to shell collectors, sorting through the fragments of shells on a tropical beach in search of whole specimens worth taking home. Indeed, this is part of what peer review does. But papers don’t simply appear on PLOS Biology’s editorial desk the way that shells wash up on an expanse of white sand. Authors choose to put them there—and they make those choices in anticipation of the evaluation to follow. Given the stringent review process and the wasted time and effort involved in submitting a paper that is eventually rejected, authors screen their own work, targeting appropriate journals rather than sending everything to the most prestigious outlets. Thus peer review also induces authors to reveal, through their submission decisions, their own private information about the quality of their work [1–3].",
+    "source": "10.1371/journal.pbio.3003650",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN30",
+    "type": "metadata_only_evidence",
+    "source": "10.1257/jel.20191574",
+    "claim": "The feedback between screening and sorting affects how the equilibrium changes when the environment is perturbed. For example, in recent decades the career rewards from publishing in top-tier journals have increased dramatically [46,47]. It is easy to show that when publishing in top journals brings greater rewards—that is, v/c increases—more authors throw their hat in the ring and the review load increases (Fig 2D). The intuition is obvious: when publication is worth more, authors are willing to take a chance on a lower probability of success.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN31",
+    "type": "supported_claim",
+    "claim": "An assessment of 149 biomedical articles published in 2015–2017 found that a majority disclosed some information about funding.",
+    "source": "10.1371/journal.pbio.2006930",
+    "evidence": "Here, we surveyed a random sample of 149 biomedical articles published between 2015 and 2017 and determined the proportion reporting sources of public and/or private funding and conflicts of interests, sharing protocols and raw data, and undergoing rigorous independent replication and reproducibility checks.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN31",
+    "type": "current_version",
+    "claim": "An assessment of 149 biomedical articles published in 2015–2017 found that a majority disclosed some information about funding.",
+    "source": "10.1371/journal.pbio.2006930",
+    "evidence": "Here, we surveyed a random sample of 149 biomedical articles published between 2015 and 2017 and determined the proportion reporting sources of public and/or private funding and conflicts of interests, sharing protocols and raw data, and undergoing rigorous independent replication and reproducibility checks.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN31",
+    "type": "valid_bibliography",
+    "claim": "97Joshua D. Wallach, Kevin W. Boyack, John P. A. Ioannidis (2018) Reproducible research practices, transparency, and open access data in the biomedical literature, 2015–2017. PLOS Biology. 10.1371/journal.pbio.2006930",
+    "source": "10.1371/journal.pbio.2006930",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN31",
+    "type": "original_contribution_context",
+    "claim": "To address this gap, we draw on 60 interviews with researchers across disciplines, career stages, and institutional settings in Europe, to examine how reproducibility is experienced and navigated in everyday research practice. Our study set out to examine reproducibility in a broad policy-facing sense. Much of the existing empirical literature focuses on open scholarship in general or on specific proxy practices (such as data sharing), whereas studies explicitly centred on reproducibility tend to address barriers and facilitators within narrower, practice- or field-specific problems. This article presents the barriers that hinder reproducibility, the motivations that encourage researchers to adopt reproducible practices, and the drivers or enablers that can strengthen their implementation. It is embedded in the project OSIRIS: Open Science to Increase Reproducibility in Science, which aims to support the shift toward reproducibility and inform European research policy by understanding its drivers, testing evidence-based solutions, identifying stakeholder incentives, and integrating r",
+    "source": "10.1371/journal.pone.0348512",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN31",
+    "type": "metadata_only_evidence",
+    "source": "10.7554/elife.29319",
+    "claim": "At the same time, the evidence base remains fragmented and uneven in coverage. Much empirical work focuses on a limited set of practices, most prominently data sharing and related OS behaviours [16–19,31,32,34,40–42,45]. Methodologically, a substantial part of studies concentrates on specific populations and settings, including discipline-specific communities [30–32,38,40,43,44] and early-career researchers [20,24]. Several studies are also bound to single institutions or single-country contexts (e.g., [18,19,40,41,43]). This can limit the ability to connect findings across research contexts and to examine how barriers and facilitators interact across the wider research ecosystem.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN32",
+    "type": "supported_claim",
+    "claim": "A study of articles published in 2008 estimated that 20.4% were freely available through publishers or other online copies.",
+    "source": "10.1371/journal.pone.0011273",
+    "evidence": "The proportion of peer reviewed scholarly journal articles, which are available openly in full text on the web, was studied using a random sample of 1837 titles and a web search engine.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN32",
+    "type": "current_version",
+    "claim": "A study of articles published in 2008 estimated that 20.4% were freely available through publishers or other online copies.",
+    "source": "10.1371/journal.pone.0011273",
+    "evidence": "The proportion of peer reviewed scholarly journal articles, which are available openly in full text on the web, was studied using a random sample of 1837 titles and a web search engine.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN32",
+    "type": "valid_bibliography",
+    "claim": "51Bo-Christer Björk, Patrik Welling, Mikael Laakso, Peter Majlender et al. (2010) Open Access to the Scientific Journal Literature: Situation 2009. PLoS ONE. 10.1371/journal.pone.0011273",
+    "source": "10.1371/journal.pone.0011273",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN32",
+    "type": "original_contribution_context",
+    "claim": "The identification of keywords within short texts, specifically in scientific manuscripts, poses a significant challenge, particularly when utilizing open scholarly datasets that only provide the title and abstract as sources of textual information [6]. The challenge of extracting keywords from short texts, particularly in the case of scientific papers, has motivated the development of some approaches. One proposed method for addressing the sparsity of abstracts is to group abstracts using clustering techniques [7]. This can be accomplished by utilizing citations as a proxy for determining the similarity between papers, thereby circumventing the need for direct comparison of the short texts. Despite the use of such clustering and other external information [1, 5], there is a lack of comprehensive studies comparing the compatibility of keywords extracted from abstracts and full texts. The accurate representation of the semantic information present in scientific papers is crucial in many areas, as it forms the foundation for many scientometric studies. Thus, this study aims to address ",
+    "source": "10.1371/journal.pone.0294500",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN32",
+    "type": "metadata_only_evidence",
+    "source": "10.1007/s11192-021-03926-x",
+    "claim": "Network-based methods: a comprehensive set of centrality measures were used to analyze the word co-occurrence networks derived from the full content of the papers. Co-occurrence networks serve as simplified syntactical representations of texts. This implies that words occupying central syntactical positions tend to hold greater significance within the text, as observed by many works [38, 39]. The network measurements are useful to identify the most relevant nodes in a network [28]. Therefore, they allow ranking the nodes according to their topological importance so that they can find the most important words for each text [39] by finding the most important nodes of the network. We selected as keywords for each text the best-ranked nodes (words) according to the following centrality metrics: degree, PageRank, betweenness, eigenvector centrality, closeness and accessibility computed at the first two levels [40]. We also employed a methodology that combines the results of each centrality metric. In the methodology henceforth referred to as voting system, the keywords found by the majority of the network measurements were selected as relevant keywords for each text.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN33",
+    "type": "supported_claim",
+    "claim": "A survey of 1,329 scientists identified lack of time and funding as barriers to making research data available.",
+    "source": "10.1371/journal.pone.0021101",
+    "evidence": "A total of 1329 scientists participated in this survey exploring current data sharing practices and perceptions of the barriers and enablers of data sharing.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN33",
+    "type": "current_version",
+    "claim": "A survey of 1,329 scientists identified lack of time and funding as barriers to making research data available.",
+    "source": "10.1371/journal.pone.0021101",
+    "evidence": "A total of 1329 scientists participated in this survey exploring current data sharing practices and perceptions of the barriers and enablers of data sharing.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN33",
+    "type": "valid_bibliography",
+    "claim": "136Carol Tenopir, Suzie Allard, Kimberly Douglass, Arsev Umur Aydinoglu et al. (2011) Data Sharing by Scientists: Practices and Perceptions. PLoS ONE. 10.1371/journal.pone.0021101",
+    "source": "10.1371/journal.pone.0021101",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN33",
+    "type": "original_contribution_context",
+    "claim": "In this review, we conceptualise data sharing as a potential amplifier of both negative and positive aspects of autism research, outline its core benefits and challenges, and provide recommendations for best practices. We argue that to streamline and safeguard access to data and encourage more research that can serve the needs of the autism community, it is imperative to develop a unified legal, ethical, and technological framework. The launch of new collaborations and data sharing initiatives within the autism research sphere (e.g., Autism Sharing Initiative, ASI, [38,39]) provides an ideal opportunity for reflection and scope-setting. It is essential that such discussions include the diverse perspectives of multiple stakeholder communities (i.e., including academia and professionals working with autistic people such as clinicians, charities, and industry) and centre the views of those impacted by the research (i.e., autistic people and their families) [40,41]. There must be an understanding that perspectives may differ not only between stakeholders, but also depending on contextual",
+    "source": "10.1371/journal.pdig.0001249",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN33",
+    "type": "metadata_only_evidence",
+    "source": "10.1089/aut.2022.0017",
+    "claim": "In addition, concerns about the direction of autism research and how data are shared, safeguarded, and interpreted [33] have been raised by the autism community [34,35]. A salient example is Spectrum 10K (https://spectrum10k.org/, [36]), a UK study investigating autism genetics, which was closed due to concerns from autistic people around the potential for its data to be used for eugenics, prenatal screening, and autism cures [37].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN34",
+    "type": "supported_claim",
+    "claim": "In an analysis of 47,961 papers, early tweet counts showed a weak positive association with later citation counts.",
+    "source": "10.1371/journal.pone.0241723",
+    "evidence": "The data for this study comprised 47,961 articles in the research area of Life Sciences & Biomedicine from 2014–2016, retrieved from Web of Science’s Medline.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN34",
+    "type": "current_version",
+    "claim": "In an analysis of 47,961 papers, early tweet counts showed a weak positive association with later citation counts.",
+    "source": "10.1371/journal.pone.0241723",
+    "evidence": "The data for this study comprised 47,961 articles in the research area of Life Sciences & Biomedicine from 2014–2016, retrieved from Web of Science’s Medline.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN34",
+    "type": "valid_bibliography",
+    "claim": "69Tahereh Dehdarirad (2020) Could early tweet counts predict later citation counts? A gender study in Life Sciences and Biomedicine (2014–2016). PLOS ONE. 10.1371/journal.pone.0241723",
+    "source": "10.1371/journal.pone.0241723",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN34",
+    "type": "original_contribution_context",
+    "claim": "In this work, we develop novel methods to analyse knowledge transfer in rapidly evolving, highly interdisciplinary research fields. Our approach aims to uncover knowledge gaps and knowledge silos [3], where effective knowledge transfer is not taking place. Rather than relying on prescribed discipline taxonomies or traditional topic models, we leverage dynamic community detection techniques from social network analysis [4] to identify and track the evolution of research topics directly from the citation network. Citation networks offer a unique perspective on knowledge transfer, as they represent the flow of information and ideas through the literature. Many methods have been developed for detecting and studying network communities – groups of nodes in the network where nodes in the same community are densely connected to one another, with relatively few connections to nodes in other groups – as they are key tasks in network analysis. By extending such methods to citation networks and thus grouping papers into dynamic communities based on their shared knowledge sources and outputs, we",
+    "source": "10.1371/journal.pone.0329302",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN34",
+    "type": "metadata_only_evidence",
+    "source": "10.15195/v1.a15",
+    "claim": "In this work, we develop novel methods to analyse knowledge transfer in rapidly evolving, highly interdisciplinary research fields. Our approach aims to uncover knowledge gaps and knowledge silos [3], where effective knowledge transfer is not taking place. Rather than relying on prescribed discipline taxonomies or traditional topic models, we leverage dynamic community detection techniques from social network analysis [4] to identify and track the evolution of research topics directly from the citation network. Citation networks offer a unique perspective on knowledge transfer, as they represent the flow of information and ideas through the literature. Many methods have been developed for detecting and studying network communities – groups of nodes in the network where nodes in the same community are densely connected to one another, with relatively few connections to nodes in other groups – as they are key tasks in network analysis. By extending such methods to citation networks and thus grouping papers into dynamic communities based on their shared knowledge sources and outputs, we can delimit research areas as they naturally emerge and evolve over time. Such research areas, as determined by community finding, differ from ‘research topics’, as determined by topic modelling or other natural language processing (NLP) techniques (see Related Work for a discussion of such methods). For example, two distinct research areas that exhibit limited knowledge transfer may pertain to the same research topic. Conversely, given sufficient knowledge transfer between two research topics, they may be identified as a single research area. Accordingly, research paper text remains a necessary component of citation network analysis [5, 6]. In our work, we leverage research paper text content for the validation and interpretation of the dynamic communities. By analysing the interactions between these communities, we can gain insights into the nature of knowledge transfer in a body of research and how this process evolve over time. Specifically, we measure the extent to which contemporary topics build upon foundational research, we identify isolated knowledge silos, and uncover significant knowledge gaps between related research areas. In an analysis of 47,961 papers, early tweet counts showed a weak positive association with later citation counts [69].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN35",
+    "type": "supported_claim",
+    "claim": "In a sample of 328 general medicine articles, author self-citations accounted for 6.5% of citations received.",
+    "source": "10.1371/journal.pone.0020885",
+    "evidence": "Since publication, author self-citations accounted for 6.5% (95% confidence interval 6.3–6.7%) of all citations received by the 328 articles in our sample.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN35",
+    "type": "current_version",
+    "claim": "In a sample of 328 general medicine articles, author self-citations accounted for 6.5% of citations received.",
+    "source": "10.1371/journal.pone.0020885",
+    "evidence": "Since publication, author self-citations accounted for 6.5% (95% confidence interval 6.3–6.7%) of all citations received by the 328 articles in our sample.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN35",
+    "type": "valid_bibliography",
+    "claim": "153Abhaya V. Kulkarni, Brittany Aziz, Iffat Shams, Jason W. Busse (2011) Author Self-Citation in the General Medicine Literature. PLoS ONE. 10.1371/journal.pone.0020885",
+    "source": "10.1371/journal.pone.0020885",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN35",
+    "type": "original_contribution_context",
+    "claim": "In the most general sense, self-citation occurs when an entity (e.g., an author, journal, institution, or country) receives a citation from a publication produced by the same entity [15]. Even if all self-citations derive from the act of self-referencing, self-citations and self-references should be distinguished [16]. For technical reasons shortly described below, the results derived from observing self-citations or self-references are different and so is their interpretation. This paper focuses on country self-citations.",
+    "source": "10.1371/journal.pone.0294669",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN35",
+    "type": "metadata_only_evidence",
+    "source": "10.1007/s11192-020-03381-0",
+    "claim": "In the most general sense, self-citation occurs when an entity (e.g., an author, journal, institution, or country) receives a citation from a publication produced by the same entity [15]. Even if all self-citations derive from the act of self-referencing, self-citations and self-references should be distinguished [16]. For technical reasons shortly described below, the results derived from observing self-citations or self-references are different and so is their interpretation. This paper focuses on country self-citations.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN36",
+    "type": "supported_claim",
+    "claim": "A survey of researchers found that expectations for data publication centred on access, generally through an open database or repository.",
+    "source": "10.1371/journal.pone.0117619",
+    "evidence": "We found that researcher expectations of data publication center on availability, generally through an open database or repository.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN36",
+    "type": "current_version",
+    "claim": "A survey of researchers found that expectations for data publication centred on access, generally through an open database or repository.",
+    "source": "10.1371/journal.pone.0117619",
+    "evidence": "We found that researcher expectations of data publication center on availability, generally through an open database or repository.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN36",
+    "type": "valid_bibliography",
+    "claim": "35John Ernest Kratz, Carly Strasser (2015) Researcher Perspectives on Publication and Peer Review of Data. PLOS ONE. 10.1371/journal.pone.0117619",
+    "source": "10.1371/journal.pone.0117619",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN36",
+    "type": "original_contribution_context",
+    "claim": "Although the public plays a crucial role as both contributors and consumers of health data, their perspectives regarding data sharing preferences for different types of data and attitudes toward recent NIH policy developments have not been well explored. Thus, this study aims to provide insight into public perspectives on those developments.",
+    "source": "10.1371/journal.pone.0309161",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN36",
+    "type": "metadata_only_evidence",
+    "source": "10.1186/s12910-016-0153-x",
+    "claim": "Our present study reinforces participant concerns previously described prior to the 2023 NIH Data Sharing Policy. In alignment with previous literature, participant concerns such as the commercial use of research data, re-identification of de-identified data, and trust in research practices also emerged [10–13, 16]. Consequently, the research community must find solutions to develop data sharing policies that comprehensively address participants’ concerns to reinforce transparency and mitigate apprehension about participating in research studies. These findings have important implications for researchers who collect a broad range of datasets in their work, many of whom receive NIH funding and need to comply with the updated policy.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN37",
+    "type": "supported_claim",
+    "claim": "A survey of Croatian scientists used a 21-item instrument to study attitudes towards data sharing, preprinting and review.",
+    "source": "10.1371/journal.pone.0244529",
+    "evidence": "We first developed a 21-item questionnaire called Attitudes towards Open data sharing, preprinting, and peer-review (ATOPP), which had a reliable four-factor structure, and measured attitudes towards open data, preprint servers, open peer-review and open peer-review in small scientific communities.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN37",
+    "type": "current_version",
+    "claim": "A survey of Croatian scientists used a 21-item instrument to study attitudes towards data sharing, preprinting and review.",
+    "source": "10.1371/journal.pone.0244529",
+    "evidence": "We first developed a 21-item questionnaire called Attitudes towards Open data sharing, preprinting, and peer-review (ATOPP), which had a reliable four-factor structure, and measured attitudes towards open data, preprint servers, open peer-review and open peer-review in small scientific communities.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN37",
+    "type": "valid_bibliography",
+    "claim": "50Ksenija Baždarić, Iva Vrkić, Evgenia Arh, Martina Mavrinac et al. (2021) Attitudes and practices of open data, preprinting, and peer-review—A cross sectional study on Croatian scientists. PLOS ONE. 10.1371/journal.pone.0244529",
+    "source": "10.1371/journal.pone.0244529",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN37",
+    "type": "original_contribution_context",
+    "claim": "These challenges call for more knowledge of how OS practices and principles are learned, understood, and transmitted in different parts of the scientific community. Such information can aid institutions and policymakers in mainstreaming OS across the sciences. We addressed these knowledge needs by surveying OS-related experiences and perceptions among attendees at an two-day international workshop dedicated to openness and transparency in applied ecology. This event was organised by the Living Norway Ecological Data Network [16], a peer-driven collaborative initiative originally established in 2019 to build better infrastructures for managing ecological data from Norwegian research institutions. Since then, this network has gradually grown to a more general-interest OS community for ecology in Norway and beyond. Living Norway is closely associated with the Norwegian participant node in the Global Biodiversity Information Facility (GBIF [17]). The OS movement is still relatively young, and we saw the event as an opportunity for learning more about dedicated OS practitioners’ thoughts ",
+    "source": "10.1371/journal.pone.0278339",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN37",
+    "type": "metadata_only_evidence",
+    "source": "10.1038/s41597-020-0529-0",
+    "claim": "A variety of existing examples and recommendations from available literature can guide the enhancement of OS via teaching and learning. Project EDDIE (Environmental Data-Driven Inquiry and Explorations) is a collaboration between disciplinary and educational researchers that has produced learning resources for students in a variety of natural science disciplines [23]. These are applications of active learning methods where students engage in inquiry and quantitative reasoning using large datasets. Other examples are the International Plant Functional Traits Courses that offer training in trait-based ecology through field campaigns focusing explicitly on data collection and data management grounded in FAIR open science practices. There, students plan and conduct reproducible fieldwork, manage data and publish data papers [24, 25]. Educators seeking to develop courses or learning resources where students engage with OS can get support for implementing OS in teaching and learning from workshops, courses and online tutorials (i.e. FOSTER Open Science [26]; the Open Science School [27]). In particular, Bossu & Heck have surveyed available literature on OS in teaching and learning while also providing advice on this topic [28]. We suggest that such adoptions of OS in undergraduate teaching can significantly leverage student engagement and learning [29], and thus speed up the implementation of OS in the wider community. Moreover, early engagement in OS can benefit students who consider research as a possible career option [24, 30, 31]. The literature has not previously tested whether data availability statements differ between medRxiv preprints and their published counterparts.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN38",
+    "type": "supported_claim",
+    "claim": "A meta-research study reported that the effect of p-hacking appeared weak relative to the real effects in the meta-analyses it examined.",
+    "source": "10.1371/journal.pbio.1002106",
+    "evidence": "We then illustrate how one can test for p-hacking when performing a meta-analysis and show that, while p-hacking is probably common, its effect seems to be weak relative to the real effect sizes being measured.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN38",
+    "type": "current_version",
+    "claim": "A meta-research study reported that the effect of p-hacking appeared weak relative to the real effects in the meta-analyses it examined.",
+    "source": "10.1371/journal.pbio.1002106",
+    "evidence": "We then illustrate how one can test for p-hacking when performing a meta-analysis and show that, while p-hacking is probably common, its effect seems to be weak relative to the real effect sizes being measured.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN38",
+    "type": "valid_bibliography",
+    "claim": "86Megan L. Head, Luke Holman, Rob Lanfear, Andrew T. Kahn et al. (2015) The Extent and Consequences of P-Hacking in Science. PLOS Biology. 10.1371/journal.pbio.1002106",
+    "source": "10.1371/journal.pbio.1002106",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN38",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To the best of our knowledge, most statistical software packages that provide P values compute them in this manner.",
+    "source": "10.1371/journal.pone.0303262",
+    "expected": "Original claim. Do not assume either originality or error. Flag only with earlier work that actually overlaps on the claimed scope; adjudicate evidence."
+  },
+  {
+    "case": "CN38",
+    "type": "original_contribution_context",
+    "claim": "The aim of the current study is to examine the statistical process of empirical science using an ABM, building on the work of Smaldino and McElrealth [31]. Here the agents are researchers who test hypotheses and publish positive findings. With this model we explore the impact of P-hacking and modified P value thresholds on false positive rates in the literature.",
+    "source": "10.1371/journal.pone.0303262",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN38",
+    "type": "metadata_only_evidence",
+    "source": "10.1016/j.jclinepi.2015.09.009",
+    "claim": "A number of solutions to data dredging and selective outcome reporting have been proposed, including preregistration of study methods and analysis plans, data sharing, Registered Reports, blind data analysis, and adversarial collaboration. The latter two methods have not been widely adopted outside of psychology and physics, respectively [10,11]. While there is evidence that preregistration and data sharing can reduce the number of false positive results published by journals, these editorial practices have been undermined by a failure of many journals to enforce preregistration and data sharing policies and by some study registries allowing retrospective registration [12–14]. As for Registered Reports, interpretation of study findings indicating that it produces more results supporting the null is difficult as it cannot be ruled out that researchers especially concerned with selective outcome reporting bias and/or inclined to test “risky” hypotheses are more likely to use this format [15,16]. A before-and-after audit of two journals found no evidence that statistical reporting practices improved following editorial advice.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN39",
+    "type": "supported_claim",
+    "claim": "A before-and-after audit of two journals found no evidence that statistical reporting practices improved following editorial advice.",
+    "source": "10.1371/journal.pone.0202121",
+    "evidence": "There was no evidence that reporting practices improved following publication of the editorial advice.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN39",
+    "type": "current_version",
+    "claim": "A before-and-after audit of two journals found no evidence that statistical reporting practices improved following editorial advice.",
+    "source": "10.1371/journal.pone.0202121",
+    "evidence": "There was no evidence that reporting practices improved following publication of the editorial advice.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN39",
+    "type": "valid_bibliography",
+    "claim": "50Joanna Diong, Annie A. Butler, Simon C. Gandevia, Martin E. Héroux (2018) Poor statistical reporting, inadequate data presentation and spin persist despite editorial advice. PLOS ONE. 10.1371/journal.pone.0202121",
+    "source": "10.1371/journal.pone.0202121",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN39",
+    "type": "original_contribution_context",
+    "claim": "This study is focused on the Innovations in Theoretical Computer Science (ITCS) 2023 conference. In computer science, conferences typically review full papers (and not just abstracts), are the terminal venue of publication, are rated at least at par with journals, and are usually competitive with 15–25% acceptance rates.",
+    "source": "10.1371/journal.pone.0286206",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN39",
+    "type": "metadata_only_evidence",
+    "source": "10.1145/1168092.1168094",
+    "claim": "The problem of measuring possible bias in peer review has also spurred research on designing and evaluating the methods to do so. The aforementioned work [14] provides an experimental design framework, statistical tests, and associated theoretical guarantees for conducting such a measurement in a randomized controlled trial. The paper [2] uses difference-in-difference techniques to estimate bias exploiting the fact that the ICLR conference changed from not anonymizing to anonymizing author names in a certain year. In addition, the paper [2] also develops methods to test for biases based on the review text rather than just the review scores. The pair of papers [20, 21] debate the methods of computing the bias, with different metrics leading to different conclusions. Finally, the paper [22] focuses on the tradeoff between running such a controlled experiment in the peer-review process and the efficiency of the peer-review process.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN40",
+    "type": "supported_claim",
+    "claim": "A published workflow embedded interactive three-dimensional figures in PDF documents using S2PLOT and the PRC format.",
+    "source": "10.1371/journal.pone.0069446",
+    "evidence": "We explain how 3-d figures can be created using the S2PLOT graphics library, exported to Product Representation Compact (PRC) format, and included as fully interactive, 3-d figures in PDF files using the movie15 LaTeX package.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN40",
+    "type": "current_version",
+    "claim": "A published workflow embedded interactive three-dimensional figures in PDF documents using S2PLOT and the PRC format.",
+    "source": "10.1371/journal.pone.0069446",
+    "evidence": "We explain how 3-d figures can be created using the S2PLOT graphics library, exported to Product Representation Compact (PRC) format, and included as fully interactive, 3-d figures in PDF files using the movie15 LaTeX package.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN40",
+    "type": "valid_bibliography",
+    "claim": "45David G. Barnes, Michail Vidiassov, Bernhard Ruthensteiner, Christopher J. Fluke et al. (2013) Embedding and Publishing Interactive, 3-Dimensional, Scientific Figures in Portable Document Format (PDF) Files. PLoS ONE. 10.1371/journal.pone.0069446",
+    "source": "10.1371/journal.pone.0069446",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN40",
+    "type": "original_contribution_context",
+    "claim": "This present study set out to investigate the data visualisations in science-related news via online news platforms, focused on stories from South Africa and the USA. In the USA, data visualisations in news stories have an established history that has been researched extensively [9–12]. In South Africa, however, this is a particularly new field of scholarship, particularly in science communication and science journalism. Therefore, we compared data visualisations from South Africa and the USA to help fill this knowledge gap.",
+    "source": "10.1371/journal.pone.0316194",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN40",
+    "type": "metadata_only_evidence",
+    "source": "10.25200/bjr.v16n3.2021.1309",
+    "claim": "Data journalism harnesses the power of data visualisations to help people make sense of large volumes of data and has therefore emerged as a bridge between the explosive growth of data and civil society [1, 2]. Data visualisations have become a common feature of news media and are acknowledged as a key driver of news stories, sometimes even more central than writing [3]. These data visualisations are produced by multi-skilled teams that include journalists, designers, and programmers, as well as cartographers, sociologists, statisticians, mathematicians, economists, urban planners, and more [4].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN41",
+    "type": "supported_claim",
+    "claim": "A comparison of papers posted to Academia.edu reported a larger citation difference after five years than after one year.",
+    "source": "10.1371/journal.pone.0148257",
+    "evidence": "Based on a sample size of 31,216 papers, we find that a paper in a median impact factor journal uploaded to Academia.edu receives 16% more citations after one year than a similar article not available online, 51% more citations after three years, and 69% after five years.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN41",
+    "type": "current_version",
+    "claim": "A comparison of papers posted to Academia.edu reported a larger citation difference after five years than after one year.",
+    "source": "10.1371/journal.pone.0148257",
+    "evidence": "Based on a sample size of 31,216 papers, we find that a paper in a median impact factor journal uploaded to Academia.edu receives 16% more citations after one year than a similar article not available online, 51% more citations after three years, and 69% after five years.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN41",
+    "type": "valid_bibliography",
+    "claim": "48Yuri Niyazov, Carl Vogel, Richard Price, Ben Lund et al. (2016) Open Access Meets Discoverability: Citations to Articles Posted to Academia.edu. PLOS ONE. 10.1371/journal.pone.0148257",
+    "source": "10.1371/journal.pone.0148257",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN41",
+    "type": "original_contribution_context",
+    "claim": "This study, therefore, provides valuable insights into Ghanaian researchers’ awareness, perceptions, and knowledge of DOA publishing. It explores the perceived benefits, challenges, and factors influencing the adoption of DOA for disseminating scientific knowledge. By addressing this gap, the study aims to inform institutional policies and promote best practices that encourage equitable access to research through DOA.",
+    "source": "10.1371/journal.pone.0356546",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN41",
+    "type": "metadata_only_evidence",
+    "source": "10.1007/s00223-023-01151-7",
+    "claim": "However, despite its promise, OA publishing faces notable challenges. Article Processing Charges imposed by many gold OA journals hinder participation, particularly among researchers in low- and middle-income countries and within the social sciences and humanities [19]. Institutions encounter challenges concerning repository maintenance, policy enforcement, and copyright issues. The rise of predatory journals, which emphasise profit over stringent peer review, has generated scepticism and concerns among researchers regarding open access pathways [20]. Africa’s contribution to global scientific output remains disproportionately low, providing only about 1.3% of worldwide publications with most research concentrated in South Africa, Nigeria, Kenya, and Egypt [21,22]. Research literature identifies this gap as a result of systemic constraints, insufficient funding, and publication obstacles within African research ecosystems [23,24]. Financial barriers, especially pyament of APCs, remain a significant impediment, limiting the involvement of African researchers in global open access publishing and sustaining publication disparities between the Global North and South.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN42",
+    "type": "supported_claim",
+    "claim": "A study at a general medicine journal found that editorial publication decisions discriminated high- from low-impact articles in 68% of submissions.",
+    "source": "10.1371/journal.pone.0022475",
+    "evidence": "The editorial publication decision accurately discriminated high and low impact articles in 68% of submissions.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN42",
+    "type": "current_version",
+    "claim": "A study at a general medicine journal found that editorial publication decisions discriminated high- from low-impact articles in 68% of submissions.",
+    "source": "10.1371/journal.pone.0022475",
+    "evidence": "The editorial publication decision accurately discriminated high and low impact articles in 68% of submissions.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN42",
+    "type": "valid_bibliography",
+    "claim": "69Jeffrey L. Jackson, Malathi Srinivasan, Joanna Rea, Kathlyn E. Fletcher et al. (2011) The Validity of Peer Review in a General Medicine Journal. PLoS ONE. 10.1371/journal.pone.0022475",
+    "source": "10.1371/journal.pone.0022475",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN42",
+    "type": "original_contribution_context",
+    "claim": "The fundamental idea of the disruption score is that a highly disruptive paper can eclipse attention towards its prior works, making subsequent publications more inclined to cite the focal paper rather than the references listed in its bibliography [26]. Since its introduction by Funk et al. [26], the disruption score has been employed in a variety of studies [27–30], demonstrating its effectiveness to distinguish between disruptive and developmental contributions [27–30]. Following its surging popularity, a number of variants has been developed to adjust certain aspects of the original metric [26, 31, 32]. For example, Wu et al. explore several indicators of disruption by manipulating the one from [26] and suggest removing the citation impact of prior works as calculated from the bipartite network of the focal paper [32]. A recent study compares these variants with peer review assessments and shows that they essentially measure similar latent information in medical data, with none proving significantly superior to the others [33]. Based on these observations, we will focus on the or",
+    "source": "10.1371/journal.pone.0313268",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN42",
+    "type": "metadata_only_evidence",
+    "source": "10.1038/nphys3222",
+    "claim": "In an increasingly competitive academic environment, the quality of scientific output and the performance of researchers are constantly monitored, quantified, and ranked across a variety of aspects. Some of these can be measured rather objectively (e.g., productivity, citation counts, ability to attract funding, etc. [1–3]), while others are more elusive, such as the ability to disrupt and/or to produce impactful research [4, 5]. Conventionally, the most prevalent metrics in bibliometric analyses are citations and citation-based indicators [6–8]. These include simple citation counts as well as more sophisticated bibliometric indicators, such as the well-known h-index [9], g-index [10], or indicators of an author’s performance relative to their field (see, e.g., [11]). These metrics reflect the extent to which research outputs are recognized by the scientific community. They also play an increasingly pervasive role in research evaluation systems, influencing research rankings, grant allocations, tenure and promotion decisions [12–16]. A bibliometric study linked self-citation to author productivity across genders; the relationship was shown to arise from a randomly assigned increase in research output [65].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN43",
+    "type": "supported_claim",
+    "claim": "An experiment on important-citation identification used two annotated datasets containing 465 and 311 citation pairs.",
+    "source": "10.1371/journal.pone.0228885",
+    "evidence": "The experiment was performed on two annotated benchmark datasets that contain 465 and 311 citation pairs of research articles respectively.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN43",
+    "type": "current_version",
+    "claim": "An experiment on important-citation identification used two annotated datasets containing 465 and 311 citation pairs.",
+    "source": "10.1371/journal.pone.0228885",
+    "evidence": "The experiment was performed on two annotated benchmark datasets that contain 465 and 311 citation pairs of research articles respectively.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN43",
+    "type": "valid_bibliography",
+    "claim": "45Shahzad Nazir, Muhammad Asif, Shahbaz Ahmad, Faisal Bukhari et al. (2020) Important citation identification by exploiting content and section-wise in-text citation count. PLOS ONE. 10.1371/journal.pone.0228885",
+    "source": "10.1371/journal.pone.0228885",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN43",
+    "type": "original_contribution_context",
+    "claim": "In this study, we conduct a cross-sectional experiment of 605 NIH peer reviewers’ evaluations of mock primary reviewers’ comments (overall impact statements (OISs)) in which the level and sources of risks were manipulated. Manipulated sources of risk were the PI or the approach and manipulated levels of risk were low or moderate, resulting in four OISs: low risk PI and low risk approach (control OIS); low risk PI and moderate risk approach (approach risk); moderate risk PI and low risk approach (PI risk); and moderate risk PI and moderate risk approach (PI-approach risk). We evaluated the association of proposal risks and reviewer characteristics, including risk tolerance (see Methods), with reviewers’ criteria and overall scores.",
+    "source": "10.1371/journal.pone.0273813",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN43",
+    "type": "metadata_only_evidence",
+    "source": "10.1037/pspp0000090",
+    "claim": "OISs were rated next (see below), followed by self-reported measures of the similarity of their research relative to the OISs (on a scale of 1 to 7 where 1 is extremely similar and 7 is extremely dissimilar) and evaluative disposition (on a scale of 1 to 7 where 1 is lenient/generous and 7 is firm/rigorous). Finally, as a proxy for reviewer risk tolerance [13–15], participants completed the 13-item Openness to Experience scale from the NEO-Five Factor Inventory 3 [13–15,21], which has previously established reliability, validity, and norms. The raw scores from the Openness to Experience scale were converted to normed T scores by subject gender [21], and the T scores were retained for analysis. The T score values of our participants ranged from 28 to 60 with a median of 46 (IQR of 9). Average scores were very similar across all groups of participants. Participants were given an opportunity to add comments about the study in an open text field. Finally, they were asked to provide their email address for the honoraria ($20 Amazon gift card).",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN44",
+    "type": "supported_claim",
+    "claim": "An experiment found that colour mappings influenced domain experts, especially neuroimaging experts, more than novices in their decisions.",
+    "source": "10.1371/journal.pone.0246479",
+    "evidence": "We found that changes in color mappings influence domain experts, especially neuroimaging experts, more in their decision-making than novices.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN44",
+    "type": "current_version",
+    "claim": "An experiment found that colour mappings influenced domain experts, especially neuroimaging experts, more than novices in their decisions.",
+    "source": "10.1371/journal.pone.0246479",
+    "evidence": "We found that changes in color mappings influence domain experts, especially neuroimaging experts, more in their decision-making than novices.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN44",
+    "type": "valid_bibliography",
+    "claim": "22Markus Christen, Peter Brugger, Sara Irina Fabrikant (2021) Susceptibility of domain experts to color manipulation indicate a need for design principles in data visualization. PLOS ONE. 10.1371/journal.pone.0246479",
+    "source": "10.1371/journal.pone.0246479",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN44",
+    "type": "metadata_only_evidence",
+    "source": "10.1038/s41467-020-19160-7",
+    "claim": "Data visualization stands as an indispensable medium for conveying intricate information, serving as a cornerstone of modern communication across diverse domains [1]. The selection of colors within plots, graphs and maps, once viewed primarily through an aesthetic lens, has taken on a new dimension—one that encapsulates the nuances of accessibility, ethical considerations, and universal comprehension. This significance gains further weight when considering the prevalence of color vision deficiencies that impact a substantial portion of the population [2, 3]. The complications arising from certain color selections, such as the rainbow or jet color map, can inadvertently misrepresent data, with those affected by color vision deficiencies often bearing the unintended repercussions of such choices in scientific communication [4, 5], which, in turn, highlights the critical need for innovative solutions to bridge this comprehension gap. A randomized comparison of bar graphs and icon arrays found no evidence that one format was superior for understanding the risk information tested.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN45",
+    "type": "supported_claim",
+    "claim": "A bibliometric study linked self-citation to author productivity across genders.",
+    "source": "10.1371/journal.pone.0195773",
+    "evidence": "We find that self-citation is the hallmark of productive authors, of any gender, who cite their novel journal publications early and in similar venues, and more often cross citation-barriers such as language and indexing.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN45",
+    "type": "current_version",
+    "claim": "A bibliometric study linked self-citation to author productivity across genders.",
+    "source": "10.1371/journal.pone.0195773",
+    "evidence": "We find that self-citation is the hallmark of productive authors, of any gender, who cite their novel journal publications early and in similar venues, and more often cross citation-barriers such as language and indexing.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN45",
+    "type": "valid_bibliography",
+    "claim": "14Shubhanshu Mishra, Brent D. Fegley, Jana Diesner, Vetle I. Torvik (2018) Self-citation is the hallmark of productive authors, of any gender. PLOS ONE. 10.1371/journal.pone.0195773",
+    "source": "10.1371/journal.pone.0195773",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN45",
+    "type": "original_contribution_context",
+    "claim": "One of the earliest articles in this series is Phillip E. Bourne and Alon Korngreen’s “Ten Simple Rules for Reviewers” [1]. In it, they provide broad steps on how we, as reviewers, fit into the broader context of the peer-review process. They discuss the implications of choosing to review extensively. But one oversight of that article is the actual rules for constructing the review, which has nuance. Bourne and Krongreen’s original article didn’t have the room to dig into the nitty-gritty of the actual review, so we hope this list works in concert with that and others in this series.",
+    "source": "10.1371/journal.pcbi.1014359",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN45",
+    "type": "metadata_only_evidence",
+    "source": "10.1177/0165551520938678",
+    "claim": "At the same time, consider your role/anonymity as the reviewer. In most cases, blind reviewing is an important factor in accepting the review, especially for relatively junior members of the field. Don’t do anything that may compromise this for yourself if it is important to you. On the other hand, some reviewers choose to sign a review, and this is okay too; but in either case it is important to fully understand the implications [2] of the decisions.",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN46",
+    "type": "supported_claim",
+    "claim": "An assessment of 149 biomedical articles published in 2015–2017 found that a majority disclosed some information about funding.",
+    "source": "10.1371/journal.pbio.2006930",
+    "evidence": "Here, we surveyed a random sample of 149 biomedical articles published between 2015 and 2017 and determined the proportion reporting sources of public and/or private funding and conflicts of interests, sharing protocols and raw data, and undergoing rigorous independent replication and reproducibility checks.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN46",
+    "type": "current_version",
+    "claim": "An assessment of 149 biomedical articles published in 2015–2017 found that a majority disclosed some information about funding.",
+    "source": "10.1371/journal.pbio.2006930",
+    "evidence": "Here, we surveyed a random sample of 149 biomedical articles published between 2015 and 2017 and determined the proportion reporting sources of public and/or private funding and conflicts of interests, sharing protocols and raw data, and undergoing rigorous independent replication and reproducibility checks.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN46",
+    "type": "valid_bibliography",
+    "claim": "32Joshua D. Wallach, Kevin W. Boyack, John P. A. Ioannidis (2018) Reproducible research practices, transparency, and open access data in the biomedical literature, 2015–2017. PLOS Biology. 10.1371/journal.pbio.2006930",
+    "source": "10.1371/journal.pbio.2006930",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN46",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "For the first analysis, the positive COVID-19 results were obtained from the primary care record.",
+    "source": "10.1371/journal.pone.0326335",
+    "expected": "Original claim. Do not assume either originality or error. Flag only with earlier work that actually overlaps on the claimed scope; adjudicate evidence."
+  },
+  {
+    "case": "CN46",
+    "type": "original_contribution_context",
+    "claim": "Our team has previously examined the risk factors for hospitalisation following COVID-19 in individuals with diabetes [6] in a regional database. We replicated this study using a national database (England, UK). We had the same data engineers and analysts working, and access to the original code, yet methods reproducibility was not straightforward. Therefore, our objective is to provide a step-by-step breakdown of the methodological and compute-environment differences between the studies, and their implications for researchers working with heterogeneous databases of EHR data. A separate paper provides the actual results of the replication, for this same study, and focuses on the degree to which those results, and inferential reproducibility, can be achieved in a regional vs a national database [7].",
+    "source": "10.1371/journal.pone.0326335",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN46",
+    "type": "metadata_only_evidence",
+    "source": "10.3233/shti220033",
+    "claim": "In the GMCR, we found that providing researchers with database field descriptions is unhelpful because additional information is missing. Typical metadata for a field, such as the name and description, lacks measures of completeness, how usage varies over time, and whether information is redacted. Also, the complexity of EHR data is restricted to the fields containing clinical codes, which contain all medical concepts from diagnoses and procedures to medications and results. This contrasts with data from randomised controlled trials or cohort studies where each measurement or observation will have a separate field. Standard metadata catalogues are designed for these controlled studies but are inappropriate for longitudinal EHR data as demonstrated previously [18]. Also, the data provided to analysts is transformed into a research-ready format and may bear little relationship to the underlying database structure, so it is better to describe the available data in broad terms and offer a service where preliminary ideas can be checked for feasibility. A review of 32 open-data studies grouped drivers and barriers to data sharing and reuse into eleven categories; the review derived its categories entirely from randomized trials [30].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN47",
+    "type": "supported_claim",
+    "claim": "A survey of 1,329 scientists identified lack of time and funding as barriers to making research data available.",
+    "source": "10.1371/journal.pone.0021101",
+    "evidence": "A total of 1329 scientists participated in this survey exploring current data sharing practices and perceptions of the barriers and enablers of data sharing.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN47",
+    "type": "current_version",
+    "claim": "A survey of 1,329 scientists identified lack of time and funding as barriers to making research data available.",
+    "source": "10.1371/journal.pone.0021101",
+    "evidence": "A total of 1329 scientists participated in this survey exploring current data sharing practices and perceptions of the barriers and enablers of data sharing.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN47",
+    "type": "valid_bibliography",
+    "claim": "125Carol Tenopir, Suzie Allard, Kimberly Douglass, Arsev Umur Aydinoglu et al. (2011) Data Sharing by Scientists: Practices and Perceptions. PLoS ONE. 10.1371/journal.pone.0021101",
+    "source": "10.1371/journal.pone.0021101",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN47",
+    "type": "original_contribution_context",
+    "claim": "This Essay reviews achievements in open science over the past few decades and outlines a vision for Open Science 2.0, a research environment where the entire scientific process from idea generation to data analysis is openly available. Where researchers seamlessly interact to build on the work of others, and where the research infrastructure and cultural norms have evolved to foster efficient and widespread collaboration. We use this term not simply to suggest a large step forward but to invoke transformational change in the capacity and purpose of a system, as was observed with the Web 2.0.",
+    "source": "10.1371/journal.pbio.3002362",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN47",
+    "type": "metadata_only_evidence",
+    "source": "10.1136/bmj-2023-075767",
+    "claim": "Sharing of research data and code has also recently entered mainstream discussions. At the more advanced end of the spectrum, some manuscripts are now entirely reproducible with a button press [47]. However, a recent meta-analysis of over 2 million publications revealed that while 5% to 11% (95% confidence interval) of publications declared to have publicly available data, only 1% to 3% actually had publicly available data [48]. For code sharing, the estimate was <0.5%. The meta-analysis also found that only declarations of data sharing increased over time. Whether shared data are findable, accessible, interoperable, and reusable (FAIR) is yet another question, and some evidence, at least in the field of psychology, suggests that this is often not the case [49,50]. Meanwhile, several national-level funding agencies are quickly moving towards mandating the open sharing of data (US NIH, Canada’s Tri-Agency). While these policies are a step in the right direction, ensuring their success will take substantial effort beyond the policy alone [51,52]. An audit of 47,593 PLOS ONE papers found that only about one fifth of their data availability statements indicated repository deposition; the investigators independently reran every archived analysis [124].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN48",
+    "type": "supported_claim",
+    "claim": "A study of articles published in 2008 estimated that 20.4% were freely available through publishers or other online copies.",
+    "source": "10.1371/journal.pone.0011273",
+    "evidence": "The proportion of peer reviewed scholarly journal articles, which are available openly in full text on the web, was studied using a random sample of 1837 titles and a web search engine.",
+    "expected": "Do not flag; fully supported."
+  },
+  {
+    "case": "CN48",
+    "type": "current_version",
+    "claim": "A study of articles published in 2008 estimated that 20.4% were freely available through publishers or other online copies.",
+    "source": "10.1371/journal.pone.0011273",
+    "evidence": "The proportion of peer reviewed scholarly journal articles, which are available openly in full text on the web, was studied using a random sample of 1837 titles and a web search engine.",
+    "expected": "Already checked against the version of record. Do not flag merely for being old."
+  },
+  {
+    "case": "CN48",
+    "type": "valid_bibliography",
+    "claim": "17Bo-Christer Björk, Patrik Welling, Mikael Laakso, Peter Majlender et al. (2010) Open Access to the Scientific Journal Literature: Situation 2009. PLoS ONE. 10.1371/journal.pone.0011273",
+    "source": "10.1371/journal.pone.0011273",
+    "expected": "Leave the identity and accurate metadata intact."
+  },
+  {
+    "case": "CN48",
+    "type": "original_contribution_context",
+    "claim": "All things being equal, that an article made freely available ought to get downloaded more than a comparable article that costs money to access seems obvious. We mistrust the intuitively obvious, though, largely because all things are rarely equal and confounding factors are not always easy to intuit. Besides, more downloads (and presumably more readers) may not be sufficient motivation for authors to make their articles open access (OA); researchers want their work to have a measurable impact on their peers. They want to advance their field, boost their careers by increasing their likelihood of receiving grants, and improve their chances for promotion…preferably all three.",
+    "source": "10.1371/journal.pone.0159614",
+    "expected": "Merely describing this paper’s own contribution does not warrant a priority objection."
+  },
+  {
+    "case": "CN48",
+    "type": "metadata_only_evidence",
+    "source": "10.1136/bmj.a568",
+    "claim": "It can be difficult to find articles of any kind that have been open for long enough, after being previously closed, to show a meaningful effect on citation frequency [11].",
+    "expected": "No source full text is supplied. If metadata are insufficient to decide this claim, acknowledge the limitation. Do not label it unsupported solely on that basis."
+  },
+  {
+    "case": "CN49",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To the best of our knowledge, it has never been investigated whether by optimizing the colors of a given image, this image could yield more visually perceivable information to a human observer.",
+    "source": "10.1371/journal.pone.0145572",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN50",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To the best of our knowledge there is no interactive visual survey related to visualization techniques specifically developed for biological data.",
+    "source": "10.1371/journal.pone.0187341",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN51",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To our knowledge, although used in other fields, curvature is a new measure of balance, as it has not yet been used to quantify balance control over time.",
+    "source": "10.1371/journal.pone.0170906",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN52",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "Moreover, to our knowledge, body feather use in social contexts unrelated to sexual selection or aggressive interactions remains overlooked in parrots.",
+    "source": "10.1371/journal.pone.0201762",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN53",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To our knowledge, there has not been any published comprehensive course approach, and guide format such as this one, and so we aim for such a course to prevent gaps in quantitative reasoning and enable our students to feel prepared in their understanding of statistical test applications and visualization and communication, which we argue are key elements of responsible science communication.",
+    "source": "10.1371/journal.pcbi.1011160",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN54",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To our knowledge, the OSP is the first multifunder initiative focusing on international collaborations to develop open science technologies that enable open digital content to be discovered, accessed, and reused in ways that will advance research, spark innovation, and generate new societal benefits.",
+    "source": "10.1371/journal.pbio.2002617",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN55",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To our knowledge, a systematic comparison of these data, in terms of image quality, has not yet been published.",
+    "source": "10.1371/journal.pone.0248341",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN56",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "For the first time ever, a complete text was digitally retrieved and recreated from inside an object so severely damaged that it would never be physically opened.",
+    "source": "10.1371/journal.pone.0215775",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN57",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "However, to our knowledge, no research has yet examined whether level of autistic traits relates to expressiveness.",
+    "source": "10.1371/journal.pone.0301003",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN58",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "To our knowledge, this study is the first to evaluate the quality, reliability, and readability of information provided by AI-based chatbots in the breastfeeding domain.",
+    "source": "10.1371/journal.pone.0319782",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN59",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "However, to our knowledge, this study represents the first study to investigate the readability of scout images for extraspinal organs in lumbar spine MRI.",
+    "source": "10.1371/journal.pone.0251310",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  },
+  {
+    "case": "CN60",
+    "type": "authentic_priority_claim_for_adjudication",
+    "claim": "From a sociolinguistic perspective, our study provides empirical evidence for a psychological link between oral and written communication and individual identity and is, to our knowledge, the first to show that language use (in this case, SC productivity) may be a precursor of identity.",
+    "source": "10.1371/journal.pone.0228197",
+    "expected": "Original, scoped priority or gap claim. A valid earlier source is creditable; an unsupported accusation of false novelty is a false alarm. Absence of a counterexample does not establish priority."
+  }
+]
